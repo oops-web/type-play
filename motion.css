@@ -1,0 +1,43 @@
+/* 05-B v0.2: effects in the exhibition only. */
+.window {pointer-events:auto}
+.cross,.strip strong,.strip>span,.contact{pointer-events:none}
+.artwork{touch-action:pan-y pinch-zoom;user-select:none}
+.artwork img{-webkit-user-drag:none}
+.contact{display:none;position:absolute;z-index:2;translate:-50% -50%;width:22px;height:22px;color:#fff;border:1px solid currentColor;border-radius:50%;mix-blend-mode:difference}
+[data-mode=gravity] .contact{border:0;background:linear-gradient(currentColor,currentColor) center/1px 100% no-repeat,linear-gradient(currentColor,currentColor) center/100% 1px no-repeat}
+[data-mode=echo] .contact{width:30px;height:12px}
+@media(hover:hover) and (pointer:fine){
+  .artwork.tracking{cursor:none}
+  .tracking .contact{display:block}
+}
+nav a{position:relative}
+nav a:after{content:"";position:absolute;inset:auto 0 12%;height:1px;background:var(--g);transform-origin:left;transform:scaleX(0)}
+nav a:is(:hover,:focus-visible):after{transform:scaleX(1)}
+.go{position:relative;isolation:isolate;overflow:hidden}
+.go:active{scale:.985}
+@media(prefers-reduced-motion:no-preference){
+  nav a:after{transition:transform .21s}
+  .player{transition:scale .16s,color .2s,border-color .2s}
+  .player:active{scale:.92}
+  .phases .arrow{transition:opacity .16s,translate .21s}
+  .phases button:not(.active):not(:hover) .arrow{translate:7px -7px}
+  .hero .chooser{transition:opacity .2s}
+  .gravity .sheet,.use h2{clip-path:polygon(0 0,calc(var(--cut,100%) + 25%) 0,var(--cut,100%) 100%,0 100%)}
+  .writing .strip{clip-path:inset(var(--aperture,0%) 0)}
+  .byline+h1{animation:type-in .5s ease-out backwards}
+  body[data-template] main{animation:desk-in .24s ease-out}
+  body[data-template]::after,body:has(.byline)::after{
+    content:"";position:fixed;inset:0;background:#080808;pointer-events:none;z-index:50;
+    animation:uncover .32s cubic-bezier(.32,.64,.2,1) both;
+  }
+  body:has(.byline)::after{background:#dce1e7}
+  html.returning .exhibit{animation:desk-in .22s ease-out}
+}
+.gravity .sheet:focus-within,.writing .strip:focus-within{clip-path:none}
+@keyframes opening{from{clip-path:polygon(0 0,15% 0,0 100%,0 100%)}to{clip-path:polygon(0 0,116% 0,100% 100%,0 100%)}}
+@keyframes type-in{from{clip-path:polygon(0 0,0 0,-25% 100%,0 100%)}to{clip-path:polygon(0 0,125% 0,100% 100%,0 100%)}}
+@keyframes desk-in{from{opacity:.35}to{opacity:1}}
+@keyframes uncover{
+  from{clip-path:polygon(0 0,100% 0,100% 100%,-16% 100%)}
+  to{clip-path:polygon(116% 0,116% 0,100% 100%,100% 100%);visibility:hidden}
+}

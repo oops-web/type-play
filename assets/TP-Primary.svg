@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="882" height="140" viewBox="0 0 882 140" >
+<g id="badge" transform="scale(1.59)"><g id="TP-sign" transform="matrix(1 0 -.15 1 13.2 0)" fill="#B5FF26"><path fill-rule="evenodd" id="T-wing" d="M0 0H73L49 23H39V68L19 88H14V23H0Z"/>
+<path fill-rule="evenodd" id="P-drive" d="M46 32L80 0H108L125 17V43L106 62H71V72L55 88H46ZM74 16V47L103 31Z"/>
+</g>
+</g>
+<g id="word" transform="translate(252 0)"><g id="TYPE-PLAY" transform="matrix(1 0 -.15 1 12 0)" fill="#DCE1E7"><g id="letter-0" transform="translate(0 0)"><path fill-rule="evenodd" id="letter-T0" d="M0 0H74V21H49V80H24V21H0Z"/>
+</g>
+<g id="letter-1" transform="translate(75 0)"><path fill-rule="evenodd" id="letter-Y1" d="M0 0H26L39 29L52 0H78L51 51V80H27V51Z"/>
+</g>
+<g id="letter-2" transform="translate(154 0)"><path fill-rule="evenodd" id="letter-P2" d="M0 0H57L71 14V43L57 57H24V80H0ZM24 19V38H45L48 35V22L45 19Z"/>
+</g>
+<g id="letter-3" transform="translate(231 0)"><path fill-rule="evenodd" id="letter-E3" d="M0 0H65V19H24V30H59L55 48H24V61H65V80H0Z"/>
+</g>
+<g id="letter-4" transform="translate(324 0)"><path fill-rule="evenodd" id="letter-P4" d="M0 0H57L71 14V43L57 57H24V80H0ZM24 19V38H45L48 35V22L45 19Z"/>
+</g>
+<g id="letter-5" transform="translate(401 0)"><path fill-rule="evenodd" id="letter-L5" d="M0 0H24V59H62V80H0Z"/>
+</g>
+<g id="letter-6" transform="translate(464 0)"><path fill-rule="evenodd" id="letter-A6" d="M0 80L21 0H57L78 80H54L51 67H27L24 80ZM31 49H47L39 16Z"/>
+</g>
+<g id="letter-7" transform="translate(526 0)"><path fill-rule="evenodd" id="letter-Y7" d="M0 0H26L39 29L52 0H78L51 51V80H27V51Z"/>
+</g>
+</g>
+</g>
+<g id="chinese" transform="translate(252 98) scale(.115)"><g id="CN" fill="#DCE1E7"><g id="word_zi" transform="translate(0 0) matrix(1 0 -.092 1 33.12 0)"><path fill-rule="evenodd" id="word_zi_0" d="M0 141V64L26 38H132L151 0H224L205 38L185 58L233 38H331L360 67V127H299V89H62V112L33 141Z"/>
+<path fill-rule="evenodd" id="word_zi_1" d="M76 114H288V153L214 214V220H151V185L189 160H76Z"/>
+<path fill-rule="evenodd" id="word_zi_2" d="M0 215H360V239L331 268H0Z"/>
+<path fill-rule="evenodd" id="word_zi_3" d="M150 260H214V326L180 360H95L135 320L80 360H54L107 307H150Z"/>
+</g>
+<g id="word_you" transform="translate(502 0) matrix(1 0 -.092 1 33.12 0)"><path fill-rule="evenodd" id="word_you_0" d="M0 91V37H185L165 57L213 37H360V63L332 91Z"/>
+<path fill-rule="evenodd" id="word_you_1" d="M130 0H201L185 37L165 57L175 53L154 112L104 186L0 269V192L57 145L97 85Z"/>
+<path fill-rule="evenodd" id="word_you_2" d="M115 114H306L340 148V326L306 360H231L263 328L219 360H190L234 316H279V159H130V360H69V178Z"/>
+<path fill-rule="evenodd" id="word_you_3" d="M121 181H286V224H121Z"/>
+<path fill-rule="evenodd" id="word_you_4" d="M121 246H286V289H121Z"/>
+</g>
+<g id="word_yin" transform="translate(1004 0) matrix(1 0 -.092 1 33.12 0)"><path fill-rule="evenodd" id="word_yin_0" d="M4 5H196L230 39V150H76L68 198L48 218L96 198H230V321L196 355H62L102 315L47 355H12L67 300H168V253H2L22 96H168V60H4Z"/>
+<path fill-rule="evenodd" id="word_yin_1" d="M288 28L316 0H356V326L322 360H288Z"/>
+</g>
+<g id="word_li" transform="translate(1506 0) matrix(1 0 -.092 1 33.12 0)"><path fill-rule="evenodd" id="word_li_0" d="M0 130V72H202L182 92L230 72H321L355 106V324L321 358H187L228 317L172 358H136L192 302H291V130Z"/>
+<path fill-rule="evenodd" id="word_li_1" d="M135 0H202V72L182 92L198 86L202 96L182 200L124 285L0 360V285L76 238L119 175L135 92Z"/>
+</g>
+</g>
+</g>
+
+</svg>

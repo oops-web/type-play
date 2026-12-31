@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080808">
+<title>换一句话，字效还成立吗？｜TYPE PLAY 字有引力 · 设计案例</title>
+<meta name="description" content="从三张海报到可编辑的动态字体工具。通过真实版本对照、换字验证与产品操作，回看 TYPE PLAY 的设计决策和人机协作。">
+<link rel="icon" href="assets/TP-Symbol.svg">
+<link rel="stylesheet" href="case.css">
+<link rel="stylesheet" href="folio.css">
+<link rel="stylesheet" href="edition.css">
+<script defer src="edition.js"></script>
+<script defer src="echo.js"></script>
+<script defer src="case.js"></script>
+<link rel="stylesheet" href="home-link.css">
+<script defer src="story.js"></script></head>
+<body id="top">
+<a class="skip" href="#intro">跳至案例正文</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html" id="backHome" aria-label="返回首页"><img src="assets/TP-Symbol.svg" width="139" height="88" alt=""><img src="assets/TP-English.svg" width="630" height="80" alt="TYPE PLAY"><span class="home-label"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 12H3m8-8-8 8 8 8"/></svg><span><span class="home-prefix">返回</span>首页</span></span></a>
+    <nav aria-label="案例目录"><a href="#vision">品牌</a><a href="#gravity">字效</a><a href="#product">产品</a><a href="#applications">应用</a><a href="#roles">复盘</a></nav>
+    <a class="studio" href="studio.html">进入工作台<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a>
+  </div>
+</header>
+<main id="intro">
+  <section class="wrap cover" aria-labelledby="main-title">
+    <div class="opening">
+      <p class="kicker">字有引力 <span>个人概念项目</span></p>
+      <h1 id="main-title">换一句话，<br>字效还成立吗？</h1>
+      <p class="lead">我从三张海报出发，和 Codex 一起把液态金属、粒子引力和波形残影做成可编辑的动态字体工具。创作者可以换字、调节运动，再导出自己的作品。</p>
+      <div class="links"><a class="cta" href="studio.html#gravity">试着换一句<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a><a class="read" href="#gravity">看设计过程<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a></div>
+    </div>
+    <figure class="screen"><a class="zoom " href="case-media/studio.png" data-title="已验收的动态字体工作台" aria-label="放大查看已验收的动态字体工作台"><img src="case-media/studio.png" width="1440" height="900" alt="TYPE PLAY 工作台，模板、实时字效和参数并排显示" fetchpriority="high" decoding="async" ></a></figure>
+    <div class="credits"><p><b>我负责</b>创意策划、艺术指导、交互要求与视觉验收</p><p><b>协作</b>GPT 图像探索，Codex 辅助制作、开发与验证</p></div>
+  </section>
+  <div class="wrap films" tabindex="0" role="group" aria-label="三套动态海报，点击画面播放或暂停，标题进入对应章节">
+    <figure class="film"><button type="button" data-source="liquid.mp4" aria-label="播放液态金属循环" data-name="液态金属"><img width="1080" height="1080" src="assets/liquid.webp" alt="液态金属"><video preload="none" playsinline muted loop hidden aria-label="液态金属，六秒无声循环"></video><span class="control" aria-hidden="true"></span></button><figcaption><a href="#liquid"><strong translate="no">LIQUID</strong> 液态金属<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a></figcaption></figure>
+    <figure class="film"><button type="button" data-source="gravity.mp4" aria-label="播放粒子引力循环" data-name="粒子引力"><img width="1080" height="1080" src="assets/gravity.webp" alt="粒子引力"><video preload="none" playsinline muted loop hidden aria-label="粒子引力，六秒无声循环"></video><span class="control" aria-hidden="true"></span></button><figcaption><a href="#gravity"><strong translate="no">GRAVITY</strong> 粒子引力<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a></figcaption></figure>
+    <figure class="film"><button type="button" data-source="ae.mp4" aria-label="播放波形残影循环" data-name="波形残影"><img width="1080" height="1080" src="assets/echo.webp" alt="波形残影"><video preload="none" playsinline muted loop hidden aria-label="波形残影，六秒无声循环"></video><span class="control" aria-hidden="true"></span></button><figcaption><a href="#echo"><strong translate="no">ECHO</strong> 波形残影<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a></figcaption></figure>
+  </div>
+  <p id="status" role="status"></p>
+
+  <section class="wrap project" aria-labelledby="project-title">
+  <div class="spread"><div><h2 id="project-title">从海报到工具</h2><p>项目记录期　2026.12.29 — 12.31</p></div>
+    <p>一张海报可以逐笔修，换成另一个标题时怎么办？我把艺术指导的重点放在三件事上。字形随文案重建，运动沿笔画发生，导出的画面与预览一致。</p></div>
+  <ol class="route" aria-label="设计流程">
+    <li><a href="#vision">视觉定调<small>用 FLOW 比较三种材质</small></a></li>
+    <li><a href="#iterations">筛选与重画<small>四个版本找回汉字轮廓</small></a></li>
+    <li><a href="#echo">定义运动<small>用 AE 验证换字和残影</small></a></li>
+    <li><a href="#product">原型与复审<small>在浏览器里试写、调参</small></a></li>
+    <li><a href="#applications">输出与应用<small>用三种画幅检验构图</small></a></li>
+  </ol>
+</section>
+<section class="paper chapter" id="vision" aria-labelledby="v-title">
+    <div class="wrap">
+      <div class="spread"><h2 id="v-title">同一个词，<br>三种运动。</h2>
+        <p>我想象了一次音乐活动的宣传。预告换成开票通知，标题和画幅都变了，观众还能认出同一场活动吗？最早的实验把三个方向都写成 FLOW，让我能单独比较字的轮廓、颗粒和节奏。</p></div>
+      <figure class="flow"><a class="zoom " href="case-media/study.png" data-title="早期 FLOW 三联探索" aria-label="放大查看早期 FLOW 三联探索"><img src="case-media/study.png" width="1774" height="887" alt="早期 FLOW 三联探索" loading="lazy" decoding="async" ></a><figcaption>早期图像探索。左边看金属收锋，中间看粒子密度，右边看残影的层次。</figcaption></figure>
+      <div class="identity">
+        <div class="marks"><img width="882" height="140" src="assets/TP-Ink.svg" alt="TYPE PLAY 字有引力中英文标志" loading="lazy"></div>
+        <div><h3>动的是海报，留下的是字标。</h3><p>我希望三套效果放在一起，仍有一个清楚的品牌识别。TP 共用向前倾斜的骨架，P 的字腔藏着播放三角。中文标志沿用几何稿的切角和收钩，去掉会影响小尺寸识别的碎片。</p>
+        <div class="refs"><a href="case-media/identity.png" data-title="品牌规范" class="ref">品牌规范<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a><a href="case-media/layers.png" data-title="字形与分层" class="ref">字形与分层<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a></div></div>
+      </div>
+<section id="brand-system" aria-labelledby="bs-title" class="kit">
+  <div class="spread"><h3 id="bs-title">一个切角，两种读法。</h3><p>T 与 P 之间的切缝给出前进的方向，P 的负形读作播放键。缩小到工具栏时，优先保住这两个细节。以下为 Phase 02 的标准母版。</p></div>
+  <div class="masters">
+    <figure class="construction"><div class="measure"><img src="assets/TP-Primary.svg" loading="lazy" alt="正色主组合的边界与四周安全区" width="882" height="140"><span aria-hidden="true">X</span></div>
+      <figcaption>中英组合　≥ 300 px <span>净空 ≥ X　·　X = 标志高度 ÷ 4</span></figcaption></figure>
+    <figure class="insignia"><img src="assets/TP-Symbol.svg" loading="lazy" width="139" height="88" alt="独立 TP 符号与播放三角"><figcaption>独立符号　≥ 32 px</figcaption></figure>
+    <div class="variants"><img src="assets/TP-Ink.svg" width="882" height="140" loading="lazy" alt="荧光绿底墨黑组合"><img src="case-media/TP-Reverse.svg" width="882" height="140" loading="lazy" alt="深色底反白组合"></div>
+  </div>
+  <div class="palette" aria-label="屏幕标准色 sRGB"><div style="background:#080808"><strong>深空黑</strong><b>#080808</b><span>8 / 8 / 8</span></div><div style="background:#B5FF26"><strong>荧光绿</strong><b>#B5FF26</b><span>181 / 255 / 38</span></div><div style="background:#DCE1E7"><strong>液态银</strong><b>#DCE1E7</b><span>220 / 225 / 231</span></div><div style="background:#F5F5F3"><strong>极白</strong><b>#F5F5F3</b><span>245 / 245 / 243</span></div></div>
+  <div class="type-samples">
+    <figure><img loading="lazy" src="assets/TP-Chinese.svg" width="1660" height="360" alt="字有引力定制中文路径"><figcaption>中文署名　≥ 96 px</figcaption></figure>
+    <figure><img loading="lazy" src="assets/TP-English.svg" width="630" height="80" alt="TYPE PLAY 定制英文路径"><figcaption>英文署名　≥ 124 px</figcaption></figure>
+    <div><h3>固定字标与可变文案</h3><p>字标使用原始路径，整组等比缩放。海报短标题建议用 Noto Sans SC 900（88 / 96 px）与 Arial Black（72 / 80 px）。实际换字按字宽适配，设备字体会影响字面。</p></div>
+  </div>
+</section>
+    </div>
+  </section>
+  <section class="wrap chapter evolution" id="iterations" aria-labelledby="evolution-title">
+    <div class="spread"><h2 id="evolution-title">同一个「字」，四次取舍</h2>
+      <p>GPT 图像生成给出了三张静态初稿。液态的镜面和残影的节奏可以保留，粒子稿却让我先看到外圈星尘，再看到字。我决定留下四字方阵，重新推敲笔画。</p></div>
+    <div class="drafts">
+      <figure><a class="zoom " href="case-media/g1.png" data-title="G01 书法初稿" aria-label="放大查看G01 书法初稿"><img src="case-media/g1.png" width="1254" height="1254" alt="G01 书法初稿" loading="lazy" decoding="async" ></a><figcaption><h3>书法初稿</h3><p>毛笔飞白和环绕星尘挤在一起，笔画的边界被淹没了。</p></figcaption></figure>
+<figure><a class="zoom " href="case-media/g2.svg" data-title="G01 统一骨架" aria-label="放大查看G01 统一骨架"><img src="case-media/g2.svg" width="1800" height="1800" alt="G01 统一骨架" loading="lazy" decoding="async" ></a><figcaption><h3>统一骨架</h3><p>我要求统一粗细、切角和字面比例，先让四个字站稳。</p></figcaption></figure>
+<figure><a class="zoom " href="case-media/g3.svg" data-title="G01 断裂实验" aria-label="放大查看G01 断裂实验"><img src="case-media/g3.svg" width="1800" height="1800" alt="G01 断裂实验" loading="lazy" decoding="async" ></a><figcaption><h3>断裂实验</h3><p>我让裂口进入笔画内部。这版一度通过验收，但大块碎片仍抢眼。</p></figcaption></figure>
+<figure><a class="zoom " href="case-media/g4.png" data-title="G01 微粒成字" aria-label="放大查看G01 微粒成字"><img src="case-media/g4.png" width="2400" height="2400" alt="G01 微粒成字" loading="lazy" decoding="async" ></a><figcaption><h3>微粒成字</h3><p>复审时我重新选用 FLOW 中间的质感，让粒子构成笔画本身。</p></figcaption></figure>
+    </div>
+    <details><summary>查看原始提示词节选与制作分工</summary><div class="notes">
+      <blockquote>“四个巨大的手写榜书汉字共同形成一方自由舒展的印面”<br>“形成围绕字阵的两道断续、飘逸、有疏密变化的弧状星尘”</blockquote>
+      <p>这两句来自 G01 第一轮中文提示词。原稿忠实保留了这些要求，我在评审时改变了方向。第二、三版由 Codex 协助重建矢量字形，第四版从字形内部采样颗粒。FLOW 在第二版修订时被我撤回，到第四版才重新指定为密度参考。</p>
+      <p>AI 参与前期图像探索和提示词整理。实际使用的是 GPT 图像生成，即梦仅整理了适配词。工作台根据输入的文字实时绘制，无需调用图像生成服务。</p>
+      <div class="refs"><a href="case-media/L01.png" data-title="液态金属初稿" class="ref">液态金属初稿<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a><a href="case-media/g1.png" data-title="粒子引力初稿" class="ref">粒子引力初稿<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a><a href="case-media/E01.png" data-title="波形残影初稿" class="ref">波形残影初稿<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a></div>
+    </div></details>
+  </section>
+
+  <section class="wrap chapter gravity" id="gravity" aria-labelledby="g-title">
+    <p class="word" translate="no">GRAVITY</p>
+    <div class="spread"><h2 id="g-title">粒子飞走了，<br>为什么字还在？</h2>
+    <div><p>第一版能换字、能调参，我仍然要求重做动效。暂停在飞散高峰，右上角的「有」依然完整。我希望颗粒离开的地方出现缺口，随着风向一路侵入笔画。</p></div></div>
+    <blockquote class="quote">“文字缺失与粒子脱离必须同步发生。”<cite>我的动效修改意见</cite></blockquote>
+    <div class="plate" id="g-plate" style="--fx:60%;--fy:26%">
+  <a class="zoom master" data-title="G01 定稿" href="case-media/g4.png"><img loading="lazy" src="case-media/g4.png" alt="G01 定稿，查看原图" width="1254" height="1254"></a>
+  <div class="detail"><div class="macro" aria-hidden="true"><img alt="" loading="lazy" src="case-media/g4.png" width="1254" height="1254"></div>
+  <div class="micro"><h3>重心往左下留。</h3><p>右上角的「有」最先松开。看颗粒从字腔边缘飞出时，横画还能留下多少。</p>
+  <div class="layer-tools" role="group" aria-label="对照原稿与分层素材"><button type="button" data-layer="g4.png" aria-pressed="true">G01 定稿</button><button type="button" data-layer="G-Intact.svg" aria-pressed="false">早期骨架</button></div>
+  <p class="origin">几何骨架来自断裂实验阶段。最终稿保留辨识度，改用微粒重建笔画。</p></div></div>
+</div>
+<div class="duo">
+      <figure><a class="zoom " href="case-media/gr.png" data-title="3.55 秒同帧对照" aria-label="放大查看3.55 秒同帧对照"><span class="clip" style="aspect-ratio:640/640"><img src="case-media/gr.png" width="1360" height="760" alt="初版笔画仍完整" loading="lazy" decoding="async" style="width:212.5%;left:-5%;top:-13.750000000000002%"></span></a><figcaption><b>初版</b>3.55 秒　字的外围在动，主体仍完整</figcaption></figure><figure><a class="zoom " href="case-media/gr.png" data-title="3.55 秒同帧对照" aria-label="放大查看3.55 秒同帧对照"><span class="clip" style="aspect-ratio:640/640"><img src="case-media/gr.png" width="1360" height="760" alt="修订版右上笔画大幅解体" loading="lazy" decoding="async" style="width:212.5%;left:-107.5%;top:-13.750000000000002%"></span></a><figcaption><b>修订版</b>3.55 秒　右上先解体，左下仍聚合</figcaption></figure>
+    </div>
+    <div class="spread sub"><h3>让六秒钟有起因，也有回程。</h3><p>我定下从右上向内侵蚀的方向，并把运动分成四段。Codex 为每颗粒子保留它在字里的原位。粒子离开时笔画出现缺口，转向后再逐步补齐。</p></div>
+    <div class="frames">
+      <figure><a class="zoom " href="case-media/gf.png" data-title="三组文案的四阶段实测" aria-label="放大查看三组文案的四阶段实测"><span class="clip" style="aspect-ratio:640/640"><img src="case-media/gf.png" width="2720" height="2224" alt="凝聚　0.40 秒" loading="lazy" decoding="async" style="width:425%;left:-8.75%;top:-33.75%"></span></a><figcaption>凝聚　0.40 秒</figcaption></figure><figure><a class="zoom " href="case-media/gf.png" data-title="三组文案的四阶段实测" aria-label="放大查看三组文案的四阶段实测"><span class="clip" style="aspect-ratio:640/640"><img src="case-media/gf.png" width="2720" height="2224" alt="侵蚀　1.95 秒" loading="lazy" decoding="async" style="width:425%;left:-111.25%;top:-33.75%"></span></a><figcaption>侵蚀　1.95 秒</figcaption></figure><figure><a class="zoom " href="case-media/gf.png" data-title="三组文案的四阶段实测" aria-label="放大查看三组文案的四阶段实测"><span class="clip" style="aspect-ratio:640/640"><img src="case-media/gf.png" width="2720" height="2224" alt="飞散　3.55 秒" loading="lazy" decoding="async" style="width:425%;left:-213.75000000000003%;top:-33.75%"></span></a><figcaption>飞散　3.55 秒</figcaption></figure><figure><a class="zoom " href="case-media/gf.png" data-title="三组文案的四阶段实测" aria-label="放大查看三组文案的四阶段实测"><span class="clip" style="aspect-ratio:640/640"><img src="case-media/gf.png" width="2720" height="2224" alt="回聚　4.80 秒" loading="lazy" decoding="async" style="width:425%;left:-316.25%;top:-33.75%"></span></a><figcaption>回聚　4.80 秒</figcaption></figure>
+    </div>
+    <div class="refs"><a href="case-media/gf.png" data-title="对照「像素节拍」与 FLOW" class="ref">对照「像素节拍」与 FLOW<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a><a class="more" href="studio.html#gravity">在工作台试写 GRAVITY<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a></div>
+    <details><summary>怎样检查缺口真的出现了？</summary><div class="notes"><p>把「字有引力」两版各自 0.40 秒时的高亮像素圈出来，再看 3.55 秒时这些位置有多少变暗。初版为 3.3%，修订版为 46.3%。这项检查帮助我把视觉感受和可复核的画面变化联系起来。</p><p>检查由 Codex 执行。基准像素的绿色通道大于 150、蓝色通道小于 80，复查时统计绿色通道低于 55 的位置。其他颗粒经过原位也会影响结果，所以这组数值只描述亮度变化。</p></div></details>
+  </section>
+
+  <section class="paper chapter" id="liquid" aria-labelledby="l-title">
+    <div class="wrap">
+      <p class="word" translate="no">LIQUID</p>
+      <div class="spread"><h2 id="l-title">换成没画过的字，<br>还像液态金属吗？</h2>
+        <p>TYPE PLAY 和 FLOW 有专门修整过的轮廓。我要求再换一组从没画过的英文，验证这套造型能否复用。Codex 选了 RUSH，四个字母都走通用塑形流程。</p></div>
+      <div class="plate" id="l-plate" style="--fx:61%;--fy:50%">
+  <a class="zoom master" data-title="L01 原稿" href="case-media/L01.png"><img loading="lazy" src="case-media/L01.png" alt="L01 原稿，查看原图" width="1254" height="1254"></a>
+  <div class="detail"><div class="macro" aria-hidden="true"><img alt="" loading="lazy" src="case-media/L01.png" width="1254" height="1254"></div>
+  <div class="micro"><h3>一条绿边就够了。</h3><p>银白的大亮面撑开笔画，绿色只留在转折处。切到边光层，能看见它沿轮廓断开。</p>
+  <div class="layer-tools" role="group" aria-label="对照原稿与分层素材"><button type="button" data-layer="L01.png" aria-pressed="true">L01 原稿</button><button type="button" data-layer="L-Outlines.svg" aria-pressed="false">轮廓</button><button type="button" data-layer="Specular.png" aria-pressed="false">高光</button><button type="button" data-layer="Rim.png" aria-pressed="false">边光</button></div>
+  <p class="origin">轮廓、高光与边光取自 Phase 02 分层文件，网页换字时重新计算材质。</p></div></div>
+</div>
+<div class="material">
+        <div class="liquid-copy"><h3>先看轮廓，再看反光。</h3><p id="l-story">初版的 RUSH 更像一行镀铬的粗体字。修订时，笔画先做局部膨胀和端点拉伸，修掉 U 底部的突刺，再计算镜面反射。</p>
+        <div class="switch" role="group" aria-label="选择换字对照文案" id="words">
+        <button type="button" data-sample="0" aria-pressed="true">RUSH</button><button type="button" data-sample="1" aria-pressed="false">液态金属</button><button type="button" data-sample="2" aria-pressed="false">FLOW</button><button type="button" data-sample="3" aria-pressed="false">TYPE PLAY</button></div></div>
+        <div class="duo" id="liquidPair"><figure><a class="zoom " href="case-media/lr.png" data-title="液态字体四组原始对照" aria-label="放大查看液态字体四组原始对照"><span class="clip" style="aspect-ratio:640/640"><img src="case-media/lr.png" width="2720" height="1568" alt="RUSH 初版" loading="lazy" decoding="async" style="width:425%;left:-213.75000000000003%;top:-136.25%"></span></a><figcaption>初版</figcaption></figure><figure><a class="zoom " href="case-media/lr.png" data-title="液态字体四组原始对照" aria-label="放大查看液态字体四组原始对照"><span class="clip" style="aspect-ratio:640/640"><img src="case-media/lr.png" width="2720" height="1568" alt="RUSH 修订版" loading="lazy" decoding="async" style="width:425%;left:-316.25%;top:-136.25%"></span></a><figcaption>修订版</figcaption></figure></div>
+      </div>
+      <p class="aside">我还要求“银滴与字身保持一致的镜面反射、绿色边光和流体运动”。换字后，程序重新寻找轮廓外缘和笔画间的空隙，决定银滴的位置和行程。遇到空间不足的字形，优先保留字的辨识度。</p>
+      <h3 class="series-label">TYPE PLAY　/　六秒循环采样</h3><div class="frames"><figure><a class="zoom " href="case-media/lf.png" data-title="四组液态文字的动态关键帧" aria-label="放大查看四组液态文字的动态关键帧"><span class="clip" style="aspect-ratio:640/640"><img src="case-media/lf.png" width="2720" height="2880" alt="起始　0 秒" loading="lazy" decoding="async" style="width:425%;left:-8.75%;top:-33.75%"></span></a><figcaption>起始　0 秒</figcaption></figure><figure><a class="zoom " href="case-media/lf.png" data-title="四组液态文字的动态关键帧" aria-label="放大查看四组液态文字的动态关键帧"><span class="clip" style="aspect-ratio:640/640"><img src="case-media/lf.png" width="2720" height="2880" alt="流动　1.5 秒" loading="lazy" decoding="async" style="width:425%;left:-111.25%;top:-33.75%"></span></a><figcaption>流动　1.5 秒</figcaption></figure><figure><a class="zoom " href="case-media/lf.png" data-title="四组液态文字的动态关键帧" aria-label="放大查看四组液态文字的动态关键帧"><span class="clip" style="aspect-ratio:640/640"><img src="case-media/lf.png" width="2720" height="2880" alt="拉伸　3 秒" loading="lazy" decoding="async" style="width:425%;left:-213.75000000000003%;top:-33.75%"></span></a><figcaption>拉伸　3 秒</figcaption></figure><figure><a class="zoom " href="case-media/lf.png" data-title="四组液态文字的动态关键帧" aria-label="放大查看四组液态文字的动态关键帧"><span class="clip" style="aspect-ratio:640/640"><img src="case-media/lf.png" width="2720" height="2880" alt="回弹　4.5 秒" loading="lazy" decoding="async" style="width:425%;left:-316.25%;top:-33.75%"></span></a><figcaption>回弹　4.5 秒</figcaption></figure></div>
+<details><summary>跟着 RUSH 看一轮银滴运动</summary>
+        <div class="frames"><figure><a class="zoom " href="case-media/lf.png" data-title="四组液态文字的动态关键帧" aria-label="放大查看四组液态文字的动态关键帧"><span class="clip" style="aspect-ratio:640/640"><img src="case-media/lf.png" width="2720" height="2880" alt="起始　0 秒" loading="lazy" decoding="async" style="width:425%;left:-8.75%;top:-341.25%"></span></a><figcaption>起始　0 秒</figcaption></figure><figure><a class="zoom " href="case-media/lf.png" data-title="四组液态文字的动态关键帧" aria-label="放大查看四组液态文字的动态关键帧"><span class="clip" style="aspect-ratio:640/640"><img src="case-media/lf.png" width="2720" height="2880" alt="流动　1.5 秒" loading="lazy" decoding="async" style="width:425%;left:-111.25%;top:-341.25%"></span></a><figcaption>流动　1.5 秒</figcaption></figure><figure><a class="zoom " href="case-media/lf.png" data-title="四组液态文字的动态关键帧" aria-label="放大查看四组液态文字的动态关键帧"><span class="clip" style="aspect-ratio:640/640"><img src="case-media/lf.png" width="2720" height="2880" alt="拉伸　3 秒" loading="lazy" decoding="async" style="width:425%;left:-213.75000000000003%;top:-341.25%"></span></a><figcaption>拉伸　3 秒</figcaption></figure><figure><a class="zoom " href="case-media/lf.png" data-title="四组液态文字的动态关键帧" aria-label="放大查看四组液态文字的动态关键帧"><span class="clip" style="aspect-ratio:640/640"><img src="case-media/lf.png" width="2720" height="2880" alt="回弹　4.5 秒" loading="lazy" decoding="async" style="width:425%;left:-316.25%;top:-341.25%"></span></a><figcaption>回弹　4.5 秒</figcaption></figure></div>
+        <p class="aside">观察 U 和 H 下方的银滴。银滴有各自的行程和相位，共用字身的反射。它们通过轮廓伸缩表现脱离感，计算时不做完整的三维流体模拟。</p>
+      </details>
+      <div class="refs"><a href="case-media/lf.png" data-title="四组文案的运动关键帧" class="ref">四组文案的运动关键帧<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a><a class="more" href="studio.html#liquid">在工作台试写 LIQUID<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a></div>
+    </div>
+  </section>
+  <section class="wrap chapter echo" id="echo" aria-labelledby="e-title">
+    <p class="word" translate="no">ECHO</p>
+    <div class="spread"><h2 id="e-title">只改一次文字，<br>每层残影都要跟上。</h2>
+      <p>我选了波形残影来做可编辑的 After Effects 模板。我的验收要求很具体，重新打开工程，换两组以上的文字，检查主字和每层残影是否同步。</p></div>
+    <div class="plate" id="e-plate" style="--fx:50%;--fy:48%">
+  <a class="zoom master" data-title="E01 原稿" href="case-media/E01.png"><img loading="lazy" src="case-media/E01.png" alt="E01 原稿，查看原图" width="1254" height="1254"></a>
+  <div class="detail"><div class="macro" aria-hidden="true"><img alt="" loading="lazy" src="case-media/E01.png" width="1254" height="1254"></div>
+  <div class="micro"><h3>让明暗记住节拍。</h3><p>绿色主字固定阅读中心，银色残影向两侧变薄。单看上、下相邻两层，可以跟着笔画的起伏读出波形。</p>
+  <div class="layer-tools" role="group" aria-label="对照原稿与分层素材"><button type="button" data-layer="E01.png" aria-pressed="true">E01 原稿</button><button type="button" data-layer="E-Outlines.svg" aria-pressed="false">矢量骨架</button><button type="button" data-layer="E-UP-01.png" aria-pressed="false">上层 01</button><button type="button" data-layer="E-DOWN-01.png" aria-pressed="false">下层 01</button></div>
+  <p class="origin">这里展示静态 KV 的拆层。下方工程测试使用 AE 原生文字层，换字后可独立渲染。</p></div></div>
+</div>
+<div class="echo-tests">
+      <figure><a class="zoom " href="case-media/echo.png" data-title="ECHO 测试帧" aria-label="放大查看ECHO 测试帧"><img src="case-media/echo.png" width="1080" height="1080" alt="ECHO 测试帧" loading="lazy" decoding="async" ></a><figcaption><b>ECHO</b>正式工程重开后的渲染帧</figcaption></figure><figure><a class="zoom " href="case-media/beat.png" data-title="BEAT 测试帧" aria-label="放大查看BEAT 测试帧"><img src="case-media/beat.png" width="1080" height="1080" alt="BEAT 测试帧" loading="lazy" decoding="async" ></a><figcaption><b>BEAT</b>保留原样式，只替换文字</figcaption></figure><figure><a class="zoom " href="case-media/wave.png" data-title="WAVE 测试帧" aria-label="放大查看WAVE 测试帧"><img src="case-media/wave.png" width="1080" height="1080" alt="WAVE 测试帧" loading="lazy" decoding="async" ></a><figcaption><b>WAVE</b>换字体和主色，每侧显示四层</figcaption></figure>
+    </div>
+    <div class="spread sub"><h3>一个字源，十七个引用。</h3><p>Codex 按我的要求用原生文字层和表达式搭建工程。主字和上下各八层残影共用同一份文字。BEAT、RUSH 和 WAVE 三次换字测试中，十七个引用都指向正确字源。</p></div>
+    <div class="frames">
+      <figure><a class="zoom " href="case-media/e0.png" data-title="AE 渲染第 0 帧" aria-label="放大查看AE 渲染第 0 帧"><span class="clip" style="aspect-ratio:1080/1080"><img src="case-media/e0.png" width="1920" height="1080" alt="ECHO 波动相位" loading="lazy" decoding="async" style="width:177.77777777777777%;left:-38.88888888888889%;top:0%"></span></a><figcaption>0 秒</figcaption></figure><figure><a class="zoom " href="case-media/e45.png" data-title="AE 渲染第 45 帧" aria-label="放大查看AE 渲染第 45 帧"><span class="clip" style="aspect-ratio:1080/1080"><img src="case-media/e45.png" width="1920" height="1080" alt="ECHO 波动相位" loading="lazy" decoding="async" style="width:177.77777777777777%;left:-38.88888888888889%;top:0%"></span></a><figcaption>1.5 秒</figcaption></figure><figure><a class="zoom " href="case-media/e90.png" data-title="AE 渲染第 90 帧" aria-label="放大查看AE 渲染第 90 帧"><span class="clip" style="aspect-ratio:1080/1080"><img src="case-media/e90.png" width="1920" height="1080" alt="ECHO 波动相位" loading="lazy" decoding="async" style="width:177.77777777777777%;left:-38.88888888888889%;top:0%"></span></a><figcaption>3 秒</figcaption></figure><figure><a class="zoom " href="case-media/e135.png" data-title="AE 渲染第 135 帧" aria-label="放大查看AE 渲染第 135 帧"><span class="clip" style="aspect-ratio:1080/1080"><img src="case-media/e135.png" width="1920" height="1080" alt="ECHO 波动相位" loading="lazy" decoding="async" style="width:177.77777777777777%;left:-38.88888888888889%;top:0%"></span></a><figcaption>4.5 秒</figcaption></figure>
+    </div>
+    <details><summary>查看 AE 工程与网页实现的区别</summary><div class="notes">
+      <p>在 AE 2026 的「01 EDIT」里，修改 INPUT + CTRL 的源文本。13 项控件集中管理主色、波幅、残影间距等属性。合成时长 6 秒，30 帧每秒。开场作品带中的 ECHO 是该工程方版渲染结果。</p>
+      <p>网页根据当前字体重新绘制文字、波形和残影。LIQUID 和 GRAVITY 直接采用网页实现。三套模板都能实时编辑，ECHO 另有经过重开验证的 AE 工程。</p></div></details>
+    <div class="refs"><a class="more" href="studio.html#echo">在工作台试写 ECHO<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a></div>
+  </section>
+
+  <section class="chapter product" id="product" aria-label="产品定位和操作流程">
+    <div class="wrap">
+      <div class="spread"><h2>换标题的时候，<br>哪些能留下？</h2><p>TYPE PLAY 面向需要反复更换文案的创作者。先选一种运动方式，换字后沿用它的节奏，再为不同渠道调整比例。以下三条任务来自设计假设，尚未做用户访谈验证。</p></div>
+<div class="jobs">
+  <div><b>品牌运营</b><span>系列活动每期换主题</span><span>保留材质与配色，保存预设</span><strong>系列主视觉</strong></div>
+  <div><b>新媒体编辑</b><span>同一条预告要发多个渠道</span><span>从方图切到竖屏，微调位置</span><strong>社交海报</strong></div>
+  <div><b>内容创作者</b><span>需要能接回起点的标题</span><span>暂停检查关键帧，导出整轮</span><strong>循环视频</strong></div>
+</div>
+<section class="structure" aria-label="网站信息架构和主创作路径">
+  <div class="map-head"><h3>从浏览到带走作品</h3><span>绿色为试写路径</span></div>
+  <div class="diagram">
+    <div class="site-start"><a href="index.html">品牌首页</a></div>
+    <div class="branches"><div>浏览三套字效<small>选择模板直达</small></div><div class="path">输入文案试写<small>有旧稿时先确认</small></div><a href="#vision">设计案例<small>查看过程，再试同款</small></a></div>
+    <div class="toolbox"><a href="studio.html">创作工作台 ↗</a>
+      <div><span>模板</span><strong>实时预览</strong><span>参数</span></div>
+      <span>播放　·　定位时间　·　检查循环</span></div>
+    <div class="exits"><div>存入预设<small>本地复用</small></div><div class="path">静态图像<small>PNG · 支持透明</small></div><div>循环视频<small>MP4 / WebM</small></div></div>
+  </div>
+  <p>试写与旧稿冲突时，可保留原稿，或先备份再新建。视频格式取决于浏览器的编码支持。</p>
+</section>
+<div class="spread"><h2 id="p-title">把「失重现场」<br>带进工作台。</h2>
+      <p>我用一场虚拟音乐活动检验创作路径。运营人员在首页试写标题，到工作台把它调成竖版，最后导出一轮完整动画。下面是这条路径的实际操作截图。</p></div>
+      <div class="walk">
+        <div class="steps" role="group" aria-label="选择操作步骤">
+          <button type="button" data-step="trial" aria-pressed="true"><strong>首页试写</strong><span>选粒子引力，输入「失重现场」，把消散范围调到 310 px。</span></button><button type="button" data-step="conflict" aria-pressed="false"><strong>保护旧稿</strong><span>遇到已有的「逐浪计划」时，可以继续原稿。选择用试写新建，旧稿会先备份到预设。</span></button><button type="button" data-step="edit" aria-pressed="false"><strong>调整画幅</strong><span>试写文案和消散范围一起带入。切换到 9:16，暂停检查笔画与留白。</span></button><button type="button" data-step="output" aria-pressed="false"><strong>导出循环</strong><span>选择 MP4，导出 1080 × 1920、每秒 30 帧的六秒循环。</span></button>
+        </div>
+        <figure><a class="zoom step-image" href="case-media/trial.png" data-title="首页试写" aria-label="放大查看首页试写"><img src="case-media/trial.png" width="1440" height="900" alt="失重现场 · 首页试写" loading="lazy" decoding="async" ></a><figcaption id="step-caption" aria-live="polite">选粒子引力，输入「失重现场」，把消散范围调到 310 px。</figcaption></figure>
+      </div>
+      <div class="refine"><h3>哪些东西应该退到画面后面？</h3><p>我在复审时写下“数值简洁可读，避免终端风格、过度精确的小数和重复标签”。两版都停在 1.5 秒。修订版把 1.00× 收为 1×，对齐单位，简化刻度，键盘仍能以 1/30 秒为步长微调。</p></div>
+      <div class="ui-proof">
+        <figure><figcaption><b>修改前</b>V0.3.2</figcaption><a class="zoom parts" href="case-media/before.png" data-title="V0.3.2 完整工作台" aria-label="放大查看V0.3.2 完整工作台"><span class="clip" style="aspect-ratio:322/117"><img src="case-media/before.png" width="1440" height="900" alt="动效参数" loading="lazy" decoding="async" style="width:447.20496894409933%;left:-344.0993788819876%;top:-388.88888888888886%"></span><span class="clip" style="aspect-ratio:840/76"><img src="case-media/before.png" width="1440" height="900" alt="时间轴" loading="lazy" decoding="async" style="width:171.42857142857142%;left:-29.642857142857142%;top:-1082.8947368421052%"></span></a></figure><figure><figcaption><b>修改后</b>V0.3.3</figcaption><a class="zoom parts" href="case-media/studio.png" data-title="V0.3.3 完整工作台" aria-label="放大查看V0.3.3 完整工作台"><span class="clip" style="aspect-ratio:322/117"><img src="case-media/studio.png" width="1440" height="900" alt="动效参数" loading="lazy" decoding="async" style="width:447.20496894409933%;left:-344.0993788819876%;top:-388.88888888888886%"></span><span class="clip" style="aspect-ratio:840/76"><img src="case-media/studio.png" width="1440" height="900" alt="时间轴" loading="lazy" decoding="async" style="width:171.42857142857142%;left:-29.642857142857142%;top:-1082.8947368421052%"></span></a></figure>
+      </div>
+      <div class="refs"><a href="case-media/phone.png" data-title="手机工作台" class="ref">手机工作台<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a><a href="case-media/studio.png" data-title="完整桌面工作台" class="ref">完整桌面工作台<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a></div>
+      <section class="component" id="components" aria-labelledby="unit-title">
+<div><h3 id="unit-title">把精度留给输入框。</h3><p>拖动滑块比较差异，输入数值精确落点。选中一行时，绿色标出调节范围。数字右对齐，单位固定，参数变动时标签不跳动。</p>
+<form id="sample-form">
+<div class="form-heading"><strong>波形残影</strong><button type="reset">恢复默认</button></div>
+<div class="param"><label for="lab-wave">波幅</label><input id="lab-wave" data-prop="wave" type="range" min="0" max="80" value="37"><label class="n-field"><input type="number" inputmode="numeric" aria-label="波幅数值，px" min="0" max="80" value="37"><span>px</span></label></div>
+<div class="param"><label for="lab-pairs">残影数量</label><input id="lab-pairs" data-prop="pairs" type="range" min="0" max="10" value="8"><label class="n-field"><input type="number" inputmode="numeric" aria-label="残影数量数值，对" min="0" max="10" value="8"><span>对</span></label></div>
+<div class="param"><label for="lab-gap">残影间距</label><input id="lab-gap" data-prop="gap" type="range" min="1" max="20" value="8"><label class="n-field"><input type="number" inputmode="numeric" aria-label="残影间距数值，px" min="1" max="20" value="8"><span>px</span></label></div>
+</form>
+<p class="component-note">桌面规范　14 px 标签，12 px 单位，30 px 数值框。手机端放大输入区域。此处可直接试调 ECHO 的同一帧，操作不会写入工作台。</p></div>
+<figure><canvas role="img" aria-label="ECHO 波形残影参数演示" id="demo" width="1080" height="1080"></canvas><figcaption hidden role="status">当前环境无法显示示例，<a href="studio.html#echo">进入工作台查看 ↗</a></figcaption></figure></section>
+<details class="review"><summary>为什么放弃了居中的品牌首页？</summary>
+        <p>居中方案让文案更集中，但也削弱了字标和液态字形之间的比例关系。我决定回到左文右图的非对称构图。后来试过的鼠标长拖尾与滚动缩放也没有保留，背景留给更轻的丝绸点阵。</p>
+        <div class="duo"><figure><a class="zoom " href="case-media/center.png" data-title="未采用的居中提案" aria-label="放大查看未采用的居中提案"><img src="case-media/center.png" width="1440" height="900" alt="未采用的居中提案" loading="lazy" decoding="async" ></a><figcaption>居中静态提案</figcaption></figure><figure><a class="zoom " href="case-media/home.jpg" data-title="已采用的非对称首页" aria-label="放大查看已采用的非对称首页"><img src="case-media/home.jpg" width="1440" height="900" alt="已采用的非对称首页" loading="lazy" decoding="async" ></a><figcaption>保留的首页实景</figcaption></figure></div>
+        <h3>鼠标经过时，谁应该动？</h3>
+        <p>“GRAVITY 的局部消散反馈可以更明显，三种字效都要有实际的鼠标交互。”我把字形的反应放在第一位。下图取自同一时刻，依次是鼠标进入前、作用中、离开后。</p>
+        <figure class="hand"><a class="zoom " href="case-media/hand.jpg" data-title="GRAVITY 鼠标交互同帧对照" aria-label="放大查看GRAVITY 鼠标交互同帧对照"><img src="case-media/hand.jpg" width="1080" height="360" alt="GRAVITY 鼠标交互同帧对照" loading="lazy" decoding="async" ></a></figure>
+        <p>我保留了 V0.3 的细节反馈，撤下 V0.4 试验的长拖尾和滚动缩放。回到 V0.3 后，我选了丝绸点阵，让波纹靠近文字时减弱。</p>
+        <div class="refs"><a href="case-media/glow.jpg" data-title="原有局部光晕" class="ref">原有局部光晕<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a><a href="case-media/cursor.jpg" data-title="放弃的长拖尾" class="ref">放弃的长拖尾<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a><a href="case-media/silk.jpg" data-title="采用的丝绸点阵" class="ref">采用的丝绸点阵<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="chapter paper" id="applications" aria-labelledby="apply-title">
+  <div class="wrap">
+    <div class="spread"><h2 id="apply-title">失重现场<br>一晚，三种尺度。</h2><div><p>概念应用　/　虚构音乐活动<br>从封面到手机预告，再到观众席里的舞台。三张字效均由工作台实际导出，活动名称、场次与场景为模拟设定。本组应用由 Codex 辅助排版合成，未实际投放。</p><div class="refs"><a class="more" href="#edition">看六组品牌应用 ↓</a><a class="more" href="#prints">平面原图展廊 ↓</a></div></div></div>
+    <div class="pairing">
+      <figure><div class="print-mock" role="img" aria-label="绿色底的失重现场宣传海报，中央为 FLOW 液态银字">
+        <div class="sheet"><div class="mast"><img alt="" loading="lazy" src="assets/TP-Symbol.svg" width="139" height="88"><span>失重现场<br>LIVE SESSION</span><strong>08.16</strong></div>
+        <img src="case-media/flow.png" loading="lazy" alt="" width="1080" height="1080">
+        <div class="footline"><b>FLOW</b><span>HALL 02<br>20:00</span><i></i></div></div>
+      </div><figcaption><b>宣传海报　/　LIQUID</b>方形主图定下活动的银色质感，日期和场地移到外侧色带。</figcaption>
+      <div class="refs"><a class="ref" data-title="查看方图原件 · 1080 × 1080" href="case-media/flow.png">查看方图原件 · 1080 × 1080 ↗</a></div></figure>
+      <figure><div class="social-mock" role="img" aria-label="手机上的失重现场竖版预告，绿色微粒构成标题">
+        <div class="device"><div><img src="case-media/event.png" loading="lazy" alt="" width="1080" height="1920">
+          <div class="story-top"><span>TYPE PLAY</span><em>LIVE SESSION</em></div><div class="story-bottom"><span>08.16</span><span>20:00<br>HALL 02</span></div></div></div>
+      </div><figcaption><b>竖屏预告　/　GRAVITY</b>在侵蚀前段停帧，把场次放在画面下沿，避开粒子飞散方向。</figcaption>
+      <div class="refs"><a class="ref" data-title="查看竖图原件 · 1080 × 1920" href="case-media/event.png">查看竖图原件 · 1080 × 1920 ↗</a></div></figure>
+    </div>
+    <figure class="venue">
+      <div class="stage"><img width="1672" height="941" loading="lazy" src="case-media/hall.png" alt="AI 生成的工业空间舞台和观众席"><img width="1920" height="1080" loading="lazy" src="case-media/beat-wide.png" alt="嵌入舞台大屏的 BEAT 银色波形与荧光绿主字"></div>
+      <figcaption><b>舞台大屏　/　ECHO</b>从远处只读一个词。宽屏两侧留黑，银白残影沿竖向延展。舞台环境由 GPT 图像生成，屏内为真实导出静帧。</figcaption>
+      <div class="refs"><a class="ref" data-title="查看横图原件 · 1920 × 1080" href="case-media/beat-wide.png">查看横图原件 · 1920 × 1080 ↗</a><a class="ref" data-title="查看 AI 场景底图" href="case-media/hall.png">查看 AI 场景底图 ↗</a></div>
+    </figure>
+  </div>
+</section>
+<section class="chapter" id="edition" aria-labelledby="edition-title">
+  <div class="wrap">
+    <div class="spread">
+      <div><p class="edition-kicker">失重现场　 /　 虚构概念应用</p>
+        <h2 id="edition-title">从街头，<br>到观众身上。</h2></div>
+      <div><p>把一场演出放进六种日常场景。远处的广告需要一眼读出日期，近处的手环只有一指宽。我让同一条倾斜的轨道穿过银色字形，又把它收成票根上的一排斜线。</p>
+      <p class="edition-source">字效由 TYPE PLAY 工作台导出，标识沿用品牌矢量母版。场景由 AI 辅助生成，Codex 协助排版与合成。活动、场地和商品均为模拟，未实际投放或生产。</p>
+      <div class="refs"><a href="#prints" class="more">浏览 10 份平面原图 ↓</a></div></div>
+    </div>
+    <figure class="hand ed-hero"><a class="zoom ed-shot" data-title="户外广告 · 建筑立面" aria-label="查看高清样机，户外广告 · 建筑立面" href="edition/M01-Outdoor.png"><img loading="lazy" decoding="async" width="1536" height="1024" src="edition/M01-Outdoor-720.webp" srcset="edition/M01-Outdoor-720.webp 720w, edition/M01-Outdoor-1440.webp 1440w" sizes="90vw" alt="户外广告 · 建筑立面"></a><figcaption><b><em>01</em> 户外广告</b><span>把活动名和日期留在行进方向的左侧，右侧让 FLOW 的银色笔画向外延伸。</span></figcaption></figure>
+    <div class="frames ed-pair"><figure class=""><a class="zoom ed-shot" data-title="系列海报 · 三联张贴" aria-label="查看高清样机，系列海报 · 三联张贴" href="edition/M02-Posters.png"><img loading="lazy" decoding="async" width="1536" height="1024" src="edition/M02-Posters-720.webp" srcset="edition/M02-Posters-720.webp 720w, edition/M02-Posters-1440.webp 1440w" sizes="(max-width: 720px) 90vw, 56vw" alt="系列海报 · 三联张贴"></a><figcaption><b><em>02</em> 系列海报</b><span>流动、引力、回响各自占据一张海报。三张的时间与场地落在同一条基线上。</span></figcaption></figure><figure class=""><a class="zoom ed-shot" data-title="票券与手环 · 入场凭证" aria-label="查看高清样机，票券与手环 · 入场凭证" href="edition/M03-Access.png"><img loading="lazy" decoding="async" width="1536" height="1024" src="edition/M03-Access-720.webp" srcset="edition/M03-Access-720.webp 720w, edition/M03-Access-1440.webp 1440w" sizes="(max-width: 720px) 90vw, 56vw" alt="票券与手环 · 入场凭证"></a><figcaption><b><em>03</em> 票券与手环</b><span>票根用荧光绿标明分区，手环留下场名、日期和场地。</span></figcaption></figure></div>
+    <div class="hand ed-band"><a class="zoom ed-shot" data-title="手环织纹局部 · 查看完整样机" aria-label="查看高清样机，手环织纹局部 · 查看完整样机" href="edition/M03-Access.png"><img loading="lazy" decoding="async" width="1536" height="1024" src="edition/M03-Access-720.webp" srcset="edition/M03-Access-720.webp 720w, edition/M03-Access-1440.webp 1440w" sizes="140vw" alt="手环织纹局部 · 查看完整样机"></a></div>
+    <div class="frames ed-wear"><figure class=""><a class="zoom ed-shot" data-title="服装周边 · T 恤背印" aria-label="查看高清样机，服装周边 · T 恤背印" href="edition/M04-Tee.png"><img loading="lazy" decoding="async" width="1536" height="1024" src="edition/M04-Tee-720.webp" srcset="edition/M04-Tee-720.webp 720w, edition/M04-Tee-1440.webp 1440w" sizes="(max-width: 720px) 90vw, 56vw" alt="服装周边 · T 恤背印"></a><figcaption><b><em>04</em> 服装周边</b><span>把液态字放大到肩背之间，让日期随衣料起伏。</span></figcaption></figure><figure class=""><a class="zoom ed-shot" data-title="社交媒体 · 竖版预告" aria-label="查看高清样机，社交媒体 · 竖版预告" href="edition/M05-Social.png"><img loading="lazy" decoding="async" width="1536" height="1024" src="edition/M05-Social-720.webp" srcset="edition/M05-Social-720.webp 720w, edition/M05-Social-1440.webp 1440w" sizes="(max-width: 720px) 90vw, 56vw" alt="社交媒体 · 竖版预告"></a><figcaption><b><em>05</em> 社交媒体</b><span>LIVE 的波形占据屏幕中央，时间留在拇指上方的绿色色带。</span></figcaption></figure></div>
+    <div class="spread ed-detail-heading"><h3>靠近看，材质也在变。</h3><p>同样的银色，落在纸张上会被褶皱打断，印到棉布上则跟着衣料起伏。以下细节来自样机局部，实际颜色与工艺仍需打样。</p></div>
+    <div class="frames ed-macro"><figure><a class="zoom ed-shot" data-title="海报纸张局部 · 查看完整样机" aria-label="查看高清样机，海报纸张局部 · 查看完整样机" href="edition/M02-Posters.png"><img loading="lazy" decoding="async" width="1536" height="1024" src="edition/M02-Posters-720.webp" srcset="edition/M02-Posters-720.webp 720w, edition/M02-Posters-1440.webp 1440w" sizes="110vw" alt="海报纸张局部 · 查看完整样机"></a><figcaption>张贴纸面　/　BEAT</figcaption></figure><figure><a class="zoom ed-shot" data-title="背印局部 · 查看完整样机" aria-label="查看高清样机，背印局部 · 查看完整样机" href="edition/M04-Tee.png"><img loading="lazy" decoding="async" width="1536" height="1024" src="edition/M04-Tee-720.webp" srcset="edition/M04-Tee-720.webp 720w, edition/M04-Tee-1440.webp 1440w" sizes="120vw" alt="背印局部 · 查看完整样机"></a><figcaption>棉质背印　/　TYPE PLAY</figcaption></figure></div>
+    <figure class="hand ed-station"><a class="zoom ed-shot" data-title="数字屏幕 · 站台双屏" aria-label="查看高清样机，数字屏幕 · 站台双屏" href="edition/M06-Screens.png"><img loading="lazy" decoding="async" width="1536" height="1024" src="edition/M06-Screens-720.webp" srcset="edition/M06-Screens-720.webp 720w, edition/M06-Screens-1440.webp 1440w" sizes="90vw" alt="数字屏幕 · 站台双屏"></a><figcaption><b><em>06</em> 数字屏幕</b><span>左屏读活动名称，右屏读日期和地点。两道轨迹隔着金属框相接。</span></figcaption></figure>
+  </div>
+  <section id="prints" aria-labelledby="prints-title">
+    <div class="wrap ed-tools"><div><h3 id="prints-title">平面原图展廊</h3>
+      <p>8 组共 10 份，点击查看高清原件。</p></div>
+      <div class="ed-control" hidden><output id="ed-count" aria-label="当前组">01 / 08</output>
+        <button type="button" aria-controls="ed-strip" aria-label="上一组原图" id="ed-prev">←</button>
+        <button type="button" aria-controls="ed-strip" aria-label="下一组原图" id="ed-next">→</button>
+      </div>
+    </div>
+    <div class="frames" id="ed-strip" tabindex="0" role="region" aria-label="十份平面稿，可左右滑动或按方向键浏览"><figure class="ed-print "><a class="zoom" data-title="流动海报 · 1500 × 2250" href="edition/02-Flow.png"><img width="1500" height="2250" loading="lazy" decoding="async" src="edition/02-Flow-800.webp" alt="流动海报高清原图"></a><figcaption><b>流动海报</b><span>1500 × 2250</span></figcaption></figure>
+<figure class="ed-print "><a class="zoom" data-title="引力海报 · 1500 × 2250" href="edition/02-Gravity.png"><img width="1500" height="2250" loading="lazy" decoding="async" src="edition/02-Gravity-800.webp" alt="引力海报高清原图"></a><figcaption><b>引力海报</b><span>1500 × 2250</span></figcaption></figure>
+<figure class="ed-print "><a class="zoom" data-title="回响海报 · 1500 × 2250" href="edition/02-Beat.png"><img width="1500" height="2250" loading="lazy" decoding="async" src="edition/02-Beat-800.webp" alt="回响海报高清原图"></a><figcaption><b>回响海报</b><span>1500 × 2250</span></figcaption></figure>
+<figure class="ed-print "><a class="zoom" data-title="社交竖版 · 1080 × 1920" href="edition/05-Story.png"><img width="1080" height="1920" loading="lazy" decoding="async" src="edition/05-Story-800.webp" alt="社交竖版高清原图"></a><figcaption><b>社交竖版</b><span>1080 × 1920</span></figcaption></figure>
+<figure class="ed-print "><a class="zoom" data-title="站台左屏 · 1080 × 1920" href="edition/06-Left.png"><img width="1080" height="1920" loading="lazy" decoding="async" src="edition/06-Left-800.webp" alt="站台左屏高清原图"></a><figcaption><b>站台左屏</b><span>1080 × 1920</span></figcaption></figure>
+<figure class="ed-print "><a class="zoom" data-title="站台右屏 · 1080 × 1920" href="edition/06-Right.png"><img width="1080" height="1920" loading="lazy" decoding="async" src="edition/06-Right-800.webp" alt="站台右屏高清原图"></a><figcaption><b>站台右屏</b><span>1080 × 1920</span></figcaption></figure>
+<figure class="ed-print "><a class="zoom" data-title="透明背印 · 1800 × 2205" href="edition/04-Backprint.png"><img width="1800" height="2205" loading="lazy" decoding="async" src="edition/04-Backprint-800.webp" alt="透明背印高清原图"></a><figcaption><b>透明背印</b><span>1800 × 2205</span></figcaption></figure>
+<div class="ed-sheets"><figure class="ed-print ed-wide"><a class="zoom" data-title="户外横幅 · 2720 × 1000" href="edition/01-Outdoor.png"><img width="2720" height="1000" loading="lazy" decoding="async" src="edition/01-Outdoor-800.webp" alt="户外横幅高清原图"></a><figcaption><b>户外横幅</b><span>2720 × 1000</span></figcaption></figure>
+<figure class="ed-print ed-wide"><a class="zoom" data-title="入场券 · 2460 × 750" href="edition/03-Ticket.png"><img width="2460" height="750" loading="lazy" decoding="async" src="edition/03-Ticket-800.webp" alt="入场券高清原图"></a><figcaption><b>入场券</b><span>2460 × 750</span></figcaption></figure>
+<figure class="ed-print ed-wide"><a class="zoom" data-title="织物手环 · 2400 × 160" href="edition/03-Band.png"><img width="2400" height="160" loading="lazy" decoding="async" src="edition/03-Band-1440.webp" alt="织物手环高清原图"></a><figcaption><b>织物手环</b><span>2400 × 160</span></figcaption></figure></div></div>
+  </section>
+</section>
+<section class="wrap chapter roles" id="roles" aria-labelledby="r-title">
+    <h2 id="r-title">我的角色与复盘</h2>
+    <div class="spread"><p class="ending">我关心的是，<br>当粒子飞走时，<br>笔画有没有跟着变。</p>
+    <div><p>做第一张海报时，我会盯着一个字的轮廓。做成工具以后，我还要问，换一组字、改一个方向、缩到手机上，原来的判断还成立吗？下一步，我想重点验证长标题的可读性和低配设备上的实时预览。</p>
+      <dl>
+        <dt>我的工作</dt><dd>提出项目命题和视觉方向，选择参考与版本，定义换字、运动和产品交互要求，逐轮提出修改意见并验收。</dd>
+        <dt>GPT</dt><dd>辅助提示词整理、静态主视觉初稿探索和舞台环境生成。</dd>
+        <dt>Codex</dt><dd>协助实现矢量字形、素材分层、AE 工程、实时渲染、交互开发、浏览器测试与概念应用合成。</dd>
+      </dl></div>
+    </div>
+    <section class="summary-table" aria-label="最终交付总结">
+<h3>最终交付</h3>
+<a href="#brand-system"><b>品牌</b><span>中英字标、组合规范与三张主视觉</span><i>↗</i></a>
+<a href="#echo"><b>动效</b><span>三套网页字效与一套 ECHO 可编辑 AE 工程</span><i>↗</i></a>
+<a href="studio.html"><b>产品</b><span>品牌首页、实时工作台、预设与图片 / 视频导出</span><i>↗</i></a>
+<a href="#applications"><b>应用</b><span>三张工作台导出原件与三组应用模拟</span><i>↗</i></a>
+<p>个人概念项目，当前交付为本地可运行版本。验证范围包括换字、交互与文件输出，尚未开展真实用户研究或商业投放。</p>
+</section>
+<div class="finish"><a class="cta" href="studio.html">换成你的文字<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a><a href="index.html">品牌首页</a><a class="back" href="#top">回到顶部<svg aria-hidden="true" class="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a></div>
+    <img class="endmark" width="630" height="80" loading="lazy" src="assets/TP-English.svg" alt="TYPE PLAY">
+  </section>
+</main>
+<dialog id="viewer" aria-labelledby="image-title">
+  <div class="bar"><h2 id="image-title">查看原图</h2><button id="scale" type="button" aria-pressed="false">原始尺寸</button><button id="close" type="button" autofocus>关闭</button></div>
+  <div class="pan" tabindex="0" role="region" aria-label="作品原图，可滚动查看"><img id="full" alt="" width="1440" height="900"></div>
+</dialog>
+</body>
+</html>

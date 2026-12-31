@@ -1,0 +1,53 @@
+/* Shared destination, including the saved return position on the brand page. */
+#home,#backHome{display:inline-flex;align-items:center;min-height:44px;width:max-content;white-space:nowrap}
+#backHome img:nth-child(2){width:137px}
+.home-label{
+ display:inline-flex;align-items:center;gap:7px;margin-inline:18px;
+ padding:0 12px;height:34px;color:#dce1e7;background:#1e1e1e;
+ font:600 14px/1 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+ clip-path:polygon(0 0,calc(100% - 6px) 0,100% 6px,100% 100%,6px 100%,0 calc(100% - 6px))
+}
+#backHome .home-label{margin-left:7px;margin-right:0}
+.home-label svg{color:#b5ff26}
+:is(#home,#backHome):is(:hover,:focus-visible) .home-label{background:#b5ff26;color:#080808}
+:is(#home,#backHome):is(:hover,:focus-visible) .home-label svg{color:inherit}
+@media(min-width:731px){
+ body[data-template] header{grid-template-columns:max-content minmax(0,1fr) auto}
+}
+@media(max-width:1050px){
+ #backHome img:nth-child(2){width:110px}
+ .home-label{margin-inline:12px;padding-inline:9px;gap:5px;font-size:13px}
+}
+@media(min-width:731px) and (max-width:850px){
+ #home .logotype{display:none}
+}
+@media(max-width:730px){
+ body[data-template]:not(.focus-view) header{position:sticky;top:0;z-index:5;background:var(--paper)}
+ body[data-template] main{scroll-margin-top:var(--bar)}
+ #home .home-label{margin:0 0 0 9px}
+ .home-label{font-size:13px;gap:5px;padding-inline:8px}
+}
+@media(max-width:730px) and (min-height:620px){
+ body[data-template]:not(.focus-view) .preview{top:var(--bar)}
+ #editor,#editor :is(summary,button,input,select){scroll-margin-top:calc(var(--bar) + var(--phone-stage) + 12px)}
+}
+@media(max-width:730px) and (max-height:619px){
+ #editor,#editor :is(summary,button,input,select){scroll-margin-top:calc(var(--bar) + 8px)}
+}
+@media(max-width:455px){
+ #backHome img:nth-child(2){display:none}
+ #backHome .home-label{margin-left:0}
+ #export span{display:none}
+ #export{padding-inline:12px}
+}
+@media(max-width:390px){
+ .caseLink{margin:0;padding-inline:4px}
+ #export{padding-inline:9px}
+}
+@media(max-width:350px){
+ #home h1 img:first-child{width:26px}
+ #home .home-label{margin-left:5px;padding-inline:5px;gap:3px}
+ .actions .icon-btn{width:32px}
+ .actions{gap:1px}
+ #export{padding-inline:7px;font-size:12px}
+}

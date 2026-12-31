@@ -1,0 +1,16 @@
+/* The front canvases and all interactive elements stay in their original stacking order. */
+#silk{
+  position:fixed;inset:0;z-index:-2;display:block;width:100%;height:100%;
+  pointer-events:none;user-select:none;opacity:0;transition:opacity .52s ease-out
+}
+#silk.ready{opacity:1}
+.writing,.writing .strip{background:transparent}
+.writing .typehead,.writing #trial{background:var(--s)}
+/* Keep the silver sides of V0.3's opening shutter around the black ECHO strip. */
+.writing .strip,.writing:before{grid-column:1;grid-row:2}
+.writing:before{
+  content:"";pointer-events:none;
+  background:linear-gradient(to bottom,var(--s) var(--aperture,0%),transparent var(--aperture,0%) calc(100% - var(--aperture,0%)),var(--s) calc(100% - var(--aperture,0%)))
+}
+.writing:has(.strip:focus-within):before{background:none}
+@media(forced-colors:active){#silk{display:none}}

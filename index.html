@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>动态字体创作平台 · TYPE PLAY 字有引力</title>
+<meta name="theme-color" content="#080808">
+<meta name="description" content="输入文字，调整液态金属、粒子引力和波形残影，导出动态海报。TYPE PLAY 字有引力，个人设计与创意开发项目。">
+<link rel="icon" href="assets/TP-Symbol.svg">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="motion.css">
+<link rel="stylesheet" href="exhibition.css">
+<link rel="stylesheet" href="silk.css">
+<script>
+if(location.hash || history.state?.states)document.documentElement.classList.add('returning');
+else if(matchMedia('(prefers-reduced-motion: no-preference)').matches){
+  document.documentElement.classList.add('priming');
+  // Start the short lettering sequence after the browser has painted the brand still.
+  addEventListener('DOMContentLoaded',()=>{
+    const start=performance.now();
+    let last=start,frames=0;
+    function warm(){
+      const now=performance.now();
+      frames=now-last<42?frames+1:0;
+      last=now;
+      if(frames<4 && now-start<520 && !document.documentElement.classList.contains('entered')){
+        requestAnimationFrame(warm);
+      }else document.documentElement.classList.remove('priming');
+    }
+    requestAnimationFrame(warm);
+  },{once:true});
+}
+</script>
+<script defer src="echo.js"></script>
+<script defer src="workspace.js"></script>
+<script defer src="gesture.js"></script>
+<script defer src="exhibition.js"></script>
+<script defer src="gallery.js"></script>
+<script defer src="silk.js"></script>
+<script defer src="story.js"></script></head>
+<body>
+<a class="skip" href="#create">跳至文字试写</a>
+<main>
+<section id="home" class="hero exhibit" aria-labelledby="title">
+  <header>
+    <a class="brand" href="index.html" aria-label="TYPE PLAY 首页" aria-current="page"><img width="58" height="37" src="assets/TP-Symbol.svg" alt=""><img width="189" height="24" src="assets/TP-English.svg" alt="TYPE PLAY"></a>
+    <nav aria-label="主导航">
+      <a href="studio.html"><span class="roll"><span>工作台</span><span aria-hidden="true">工作台</span></span></a>
+      <a href="case.html"><span class="roll"><span>设计案例</span><span aria-hidden="true">设计案例</span></span><svg class="arrow ne" viewBox="0 0 32 26" aria-hidden="true"><path d="M0 13h30M18 1l12 12-12 12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></a>
+      <i class="selector" aria-hidden="true"></i>
+    </nav>
+  </header>
+  <div class="opening">
+    <div class="copy">
+      <p class="kind">动态字体创作平台</p>
+      <h1 id="title"><img src="assets/TP-Chinese.svg" alt="字有引力" width="435" height="94"></h1>
+      <p class="lead">输入一句话，把它做成动态海报。</p>
+      <p class="intro">自由换字、调节动效，导出图片或视频。</p>
+      <div class="links"><a class="go start" href="studio.html#liquid">开始创作<svg class="arrow " viewBox="0 0 32 26" aria-hidden="true"><path d="M0 13h30M18 1l12 12-12 12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></a><a class="more" href="#gravity">浏览字效<svg class="arrow down" viewBox="0 0 32 26" aria-hidden="true"><path d="M0 13h30M18 1l12 12-12 12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></a></div>
+    </div>
+    <div class="window"><div class="artwork primary" role="img" data-mode="liquid" aria-label="LIQUID">
+<img fetchpriority="high" decoding="async" width="1080" height="1080" alt="" src="assets/liquid.webp">
+<canvas width="1080" height="1080" aria-hidden="true"></canvas></div></div>
+    <p class="fallback" hidden></p>
+  </div>
+  <div class="chooser">
+    <div class="tabs" aria-label="选择预览字效"><button data-show="liquid" aria-pressed="true"><span>01</span><strong>LIQUID</strong><small>液态金属</small></button><button data-show="gravity" aria-pressed="false"><span>02</span><strong>GRAVITY</strong><small>粒子引力</small></button><button data-show="echo" aria-pressed="false"><span>03</span><strong>ECHO</strong><small>波形残影</small></button></div>
+    <div class="transport"><span class="clock"><output>00.0</output> / 06.0 s</span><button class="prev" aria-label="上一个效果"><svg class="arrow back" viewBox="0 0 32 26" aria-hidden="true"><path d="M0 13h30M18 1l12 12-12 12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button><button class="next" aria-label="下一个效果"><svg class="arrow " viewBox="0 0 32 26" aria-hidden="true"><path d="M0 13h30M18 1l12 12-12 12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button><button class="player" aria-label="暂停动画" title="暂停动画"></button></div>
+  </div>
+</section>
+
+<section id="gravity" class="exhibit gravity" aria-label="粒子引力">
+  <div class="wall">
+    <div class="artwork " role="img" data-mode="gravity" aria-label="GRAVITY">
+<img loading="lazy" decoding="async" width="1080" height="1080" alt="" src="assets/gravity.webp">
+<canvas width="1080" height="1080" aria-hidden="true"></canvas></div><i class="cross"></i><i class="cross"></i><i class="cross"></i><i class="cross"></i>
+    <div class="under"><button class="player" aria-label="暂停动画" title="暂停动画"></button><input aria-label="粒子引力时间轴" type="range" id="time" min="0" max="600" value="0"><span class="clock"><output>00.0</output> / 06.0 s</span><a href="#create">继续浏览 <svg class="arrow down" viewBox="0 0 32 26" aria-hidden="true"><path d="M0 13h30M18 1l12 12-12 12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></a></div>
+    <p class="fallback" hidden></p>
+  </div>
+  <div class="sheet">
+    <div class="meta"><span>02　/　03</span><span>粒子引力</span></div>
+    <div><h2>GRAVITY</h2><p>笔画从右上角开始松动。<br>拖动时间轴，看每一颗粒子回到原位。</p></div>
+    <div class="phases" aria-label="定位到动画阶段">
+      <button data-at="40"><span>0.4 s</span><b>凝聚</b><svg class="arrow sw" viewBox="0 0 32 26" aria-hidden="true"><path d="M0 13h30M18 1l12 12-12 12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button><button data-at="170"><span>1.7 s</span><b>侵蚀</b><svg class="arrow sw" viewBox="0 0 32 26" aria-hidden="true"><path d="M0 13h30M18 1l12 12-12 12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button><button data-at="350"><span>3.5 s</span><b>飞散</b><svg class="arrow sw" viewBox="0 0 32 26" aria-hidden="true"><path d="M0 13h30M18 1l12 12-12 12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button><button data-at="490"><span>4.9 s</span><b>回聚</b><svg class="arrow sw" viewBox="0 0 32 26" aria-hidden="true"><path d="M0 13h30M18 1l12 12-12 12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button>
+    </div>
+    <a class="go ink" href="studio.html#gravity">用粒子引力创作<svg class="arrow " viewBox="0 0 32 26" aria-hidden="true"><path d="M0 13h30M18 1l12 12-12 12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></a>
+  </div>
+</section>
+<section id="create" class="exhibit writing" aria-label="文字试写">
+  <div class="typehead">
+    <img src="assets/TP-Ink.svg" width="584" height="93" loading="lazy" alt="TYPE PLAY 字有引力">
+    <div><h2>换成你的文字。</h2><p>试写一句，调节动效，再到工作台导出。</p></div>
+    <span>03　/　03</span>
+  </div>
+  <div class="strip">
+    <div class="artwork " role="img" data-mode="echo" aria-label="ECHO">
+<img loading="lazy" decoding="async" width="1080" height="1080" alt="" src="assets/echo.webp">
+<canvas width="1080" height="1080" aria-hidden="true"></canvas></div>
+    <strong id="effect">ECHO</strong><button class="player" aria-label="暂停动画" title="暂停动画"></button>
+    <button class="prev" aria-label="试写上一款"><svg class="arrow back" viewBox="0 0 32 26" aria-hidden="true"><path d="M0 13h30M18 1l12 12-12 12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button><button class="next" aria-label="试写下一款"><svg class="arrow " viewBox="0 0 32 26" aria-hidden="true"><path d="M0 13h30M18 1l12 12-12 12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button>
+    <span id="caption">波形残影</span><button id="restore">恢复默认</button>
+    <p class="fallback" hidden></p>
+  </div>
+  <form id="trial">
+    <label for="words">输入文字试试<span class="entry"><input id="words" value="ECHO" placeholder="写一句话" spellcheck="false" autocomplete="off"><small id="meter">4 / 24</small></span></label>
+    <label for="knob"><span id="keyName">波幅</span><output id="value" for="knob">37 px</output><input type="range" min="0" max="80" value="37" id="knob"></label>
+    <button class="go ink" id="send">开始创作 <svg class="arrow " viewBox="0 0 32 26" aria-hidden="true"><path d="M0 13h30M18 1l12 12-12 12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button>
+    <p id="formHint" role="status"></p>
+  </form>
+</section>
+<section class="use exhibit" id="application" aria-labelledby="appTitle">
+  <div class="useText">
+    <p class="kind">应用示例　/　音乐活动</p>
+    <h2 id="appTitle">失重现场</h2>
+    <p>同一句话，换个画幅。<br>从手机上的活动预告，到舞台背后的大屏。</p>
+    <div class="formats"><button data-ratio="tall" aria-pressed="true"><span>竖版预告</span><b>9:16</b><svg class="arrow " viewBox="0 0 32 26" aria-hidden="true"><path d="M0 13h30M18 1l12 12-12 12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button><button data-ratio="square" aria-pressed="false"><span>社交封面</span><b>1:1</b><svg class="arrow " viewBox="0 0 32 26" aria-hidden="true"><path d="M0 13h30M18 1l12 12-12 12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button><button data-ratio="wide" aria-pressed="false"><span>舞台屏幕</span><b>16:9</b><svg class="arrow " viewBox="0 0 32 26" aria-hidden="true"><path d="M0 13h30M18 1l12 12-12 12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></button></div>
+    <a class="go apply" href="studio.html#gravity">用这个画幅创作<svg class="arrow " viewBox="0 0 32 26" aria-hidden="true"><path d="M0 13h30M18 1l12 12-12 12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></a>
+  </div>
+  <div class="sample"><div class="format" data-ratio="tall"><div class="artwork " role="img" data-mode="gravity" aria-label="GRAVITY">
+<img loading="lazy" decoding="async" width="1080" height="1080" alt="" src="assets/gravity.webp">
+<canvas width="1080" height="1080" aria-hidden="true"></canvas></div></div><div class="sampleBar"><button class="player" aria-label="暂停动画" title="暂停动画"></button><output id="pixels">1080 × 1920</output></div><p class="fallback" hidden></p></div>
+</section>
+</main>
+<canvas id="silk" aria-hidden="true"></canvas>
+<footer>
+<div><a class="brand" href="index.html" aria-label="TYPE PLAY 首页"><img width="58" height="37" src="assets/TP-Symbol.svg" alt=""><img width="189" height="24" src="assets/TP-English.svg" alt="TYPE PLAY"></a><p>个人概念项目　/　实验性动态字体创作平台</p></div>
+<nav aria-label="主导航"><a href="studio.html">工作台</a><a href="case.html">设计案例 <svg class="arrow ne" viewBox="0 0 32 26" aria-hidden="true"><path d="M0 13h30M18 1l12 12-12 12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></a></nav><a href="#home" aria-label="回到顶部"><svg class="arrow up" viewBox="0 0 32 26" aria-hidden="true"><path d="M0 13h30M18 1l12 12-12 12" fill="none" stroke="currentColor" stroke-width="2.4"/></svg></a>
+</footer>
+</body>
+</html>

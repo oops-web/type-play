@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1800" height="1800" viewBox="0 0 1200 1200" >
+<g id="solid_zi" transform="translate(210 210) matrix(1 0 -.092 1 15 0)" fill="#B5FF26"><path fill-rule="evenodd" id="solid_zi_0" d="M0 141V64L26 38H132L151 0H224L205 38L185 58L233 38H331L360 67V127H299V89H62V112L33 141Z"/>
+<path fill-rule="evenodd" id="solid_zi_1" d="M76 114H288V153L214 214V220H151V185L189 160H76Z"/>
+<path fill-rule="evenodd" id="solid_zi_2" d="M0 215H360V239L331 268H0Z"/>
+<path fill-rule="evenodd" id="solid_zi_3" d="M150 260H214V326L180 360H95L135 320L80 360H54L107 307H150Z"/>
+</g>
+<g id="solid_you" transform="translate(630 210) matrix(1 0 -.092 1 15 0)" fill="#B5FF26"><path fill-rule="evenodd" id="solid_you_0" d="M0 91V37H185L165 57L213 37H360V63L332 91Z"/>
+<path fill-rule="evenodd" id="solid_you_1" d="M130 0H201L185 37L165 57L175 53L154 112L104 186L0 269V192L57 145L97 85Z"/>
+<path fill-rule="evenodd" id="solid_you_2" d="M115 114H306L340 148V326L306 360H231L263 328L219 360H190L234 316H279V159H130V360H69V178Z"/>
+<path fill-rule="evenodd" id="solid_you_3" d="M121 181H286V224H121Z"/>
+<path fill-rule="evenodd" id="solid_you_4" d="M121 246H286V289H121Z"/>
+</g>
+<g id="solid_yin" transform="translate(210 630) matrix(1 0 -.092 1 15 0)" fill="#B5FF26"><path fill-rule="evenodd" id="solid_yin_0" d="M4 5H196L230 39V150H76L68 198L48 218L96 198H230V321L196 355H62L102 315L47 355H12L67 300H168V253H2L22 96H168V60H4Z"/>
+<path fill-rule="evenodd" id="solid_yin_1" d="M288 28L316 0H356V326L322 360H288Z"/>
+</g>
+<g id="solid_li" transform="translate(630 630) matrix(1 0 -.092 1 15 0)" fill="#B5FF26"><path fill-rule="evenodd" id="solid_li_0" d="M0 130V72H202L182 92L230 72H321L355 106V324L321 358H187L228 317L172 358H136L192 302H291V130Z"/>
+<path fill-rule="evenodd" id="solid_li_1" d="M135 0H202V72L182 92L198 86L202 96L182 200L124 285L0 360V285L76 238L119 175L135 92Z"/>
+</g>
+
+</svg>

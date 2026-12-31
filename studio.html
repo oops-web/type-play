@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#141414">
+  <title>TYPE PLAY 字有引力 · 动态字体实验室</title>
+  <link rel="icon" href="assets/TP-Symbol.svg">
+  <link rel="stylesheet" href="studio.css">
+  <link rel="stylesheet" href="desk.css">
+  <link rel="stylesheet" href="motion.css">
+  <script defer src="echo.js"></script>
+  <script defer src="gravity.js"></script>
+  <script defer src="liquid.js"></script>
+  <script defer src="workspace.js"></script>
+  <script defer src="encode.js"></script>
+  <script defer src="studio.js"></script>
+<link rel="stylesheet" href="home-link.css">
+<script defer src="story.js"></script></head>
+<body data-template="liquid">
+  <a class="skip" href="#editor">跳至参数控制</a>
+  <svg hidden aria-hidden="true" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 5 3 11l6 6M3 11h11c4 0 7 3 7 8"/></symbol>
+    <symbol id="i-redo" viewBox="0 0 24 24"><path d="M15 5l6 6-6 6m6-6H10c-4 0-7 3-7 8"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 16 16 4a2.83 2.83 0 0 1 4 4L8 20l-5 1 1-5Zm10-10 4 4"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+    <symbol id="i-shrink" viewBox="0 0 24 24"><path d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 3.5 20 12 6 20.5Z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></symbol>
+    <symbol id="i-repeat" viewBox="0 0 24 24"><path d="m15 2 4 4-4 4M4 12V9a3 3 0 0 1 3-3h12m-10 16-4-4 4-4m11-2v3a3 3 0 0 1-3 3H5"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M5 5v14M19 5l-11 7 11 7Z"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+  </svg>
+  <header>
+    <a id="home" href="index.html" aria-label="返回首页"><h1 translate="no" aria-label="TYPE PLAY 字有引力 · 动态海报工作台">
+      <img src="assets/TP-Symbol.svg" width="41" height="26" alt="" fetchpriority="high">
+      <img class="logotype" src="assets/TP-English.svg" width="132" height="17" alt="" fetchpriority="high">
+      <span>字有引力</span>
+    </h1><span class="home-label"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 12H3m8-8-8 8 8 8"/></svg><span><span class="home-prefix">返回</span>首页</span></span></a>
+    <div class="document"><label class="filename"><input id="name" name="filename" value="未命名海报" maxlength="42" autocomplete="off" aria-label="海报名称" spellcheck="false"><svg class="ico edit" aria-hidden="true"><use href="#i-edit"/></svg></label>
+    <span id="saveState" role="status"></span></div>
+    <div class="actions">
+      <button id="undo" type="button" class="icon-btn" title="撤销 (Ctrl / ⌘ + Z)" aria-label="撤销" disabled><svg class="ico undo" aria-hidden="true"><use href="#i-undo"/></svg></button>
+      <button id="redo" type="button" class="icon-btn" title="重做 (Ctrl / ⌘ + Shift + Z)" aria-label="重做" disabled><svg class="ico redo" aria-hidden="true"><use href="#i-redo"/></svg></button>
+      <span class="split"></span><a class="caseLink" href="case.html">设计案例</a>
+      <button type="button" id="export" aria-label="导出作品" title="导出 PNG 或循环视频" aria-haspopup="dialog">导出作品<span><svg class="ico download" aria-hidden="true"><use href="#i-download"/></svg></span></button>
+    </div>
+  </header>
+  <main>
+    <aside id="templates" aria-labelledby="library-title">
+      <h2 id="library-title">动态模板</h2>
+      <ul class="library">
+
+        <li class="template liquid" aria-current="true">
+          <button class="template-select" id="pick-liquid" type="button" aria-label="LIQUID 液态金属" aria-pressed="true"></button>
+          <div class="art"><img src="assets/liquid-small.webp" alt="" width="360" height="360" decoding="async" loading="lazy"></div>
+          <div class="caption"><strong translate="no">LIQUID</strong><span>液态金属</span></div>
+        </li>
+        <li class="template gravity">
+          <button class="template-select" id="pick-gravity" type="button" aria-label="GRAVITY 粒子引力" aria-pressed="false"></button>
+          <div class="art"><img src="assets/gravity-small.webp" alt="" width="360" height="360" decoding="async" loading="lazy"></div>
+          <div class="caption"><strong translate="no">GRAVITY</strong><span>粒子引力</span></div>
+        </li>
+        <li class="template echo">
+          <button class="template-select" id="pick-echo" type="button" aria-label="ECHO 波形残影" aria-pressed="false"></button>
+          <div class="art"><img src="assets/echo-small.webp" alt="" width="360" height="360" decoding="async" ></div>
+          <div class="caption"><strong translate="no">ECHO</strong><span>波形残影</span></div>
+        </li>
+      </ul>
+      <details id="saved">
+        <summary>我的预设<svg class="ico down" aria-hidden="true"><use href="#i-down"/></svg></summary>
+        <div class="presets">
+          <input id="presetName" name="presetName" class="entry" aria-label="预设名称" maxlength="32" placeholder="如 银色标题…" autocomplete="off">
+          <button class="lineBtn" id="savePreset">保存预设</button>
+        </div>
+        <div id="presetList"></div>
+        <p class="hint" id="presetStatus" role="status">保存在此浏览器，仅当前模板可用。</p>
+      </details>
+      <button id="keys" type="button" aria-haspopup="dialog">快捷键<span class="keycap">?</span></button>
+    </aside>
+
+    <section class="preview" aria-labelledby="previewTitle">
+      <div class="viewbar">
+        <h2 id="previewTitle" class="sr"><span id="live">实时预览</span></h2>
+        <div class="ratio-control"><select id="ratio" name="ratio" autocomplete="off" aria-label="画布比例" class="pick"><option value="square">1:1</option><option value="tall">9:16</option><option value="wide">16:9</option></select><svg class="ico down" aria-hidden="true"><use href="#i-down"/></svg></div>
+        <span class="dimension" translate="no">1080 × 1080</span>
+        <div class="zoom">
+          <button id="zoomOut" type="button" class="icon-btn" title="缩小画布" aria-label="缩小画布" ><svg class="ico minus" aria-hidden="true"><use href="#i-minus"/></svg></button>
+          <button id="fit" type="button" title="适应窗口" aria-label="适应窗口">适应</button>
+          <button id="zoomIn" type="button" class="icon-btn" title="放大画布" aria-label="放大画布" ><svg class="ico plus" aria-hidden="true"><use href="#i-plus"/></svg></button>
+          <span class="split"></span>
+          <button id="expand" type="button" class="icon-btn" title="专注预览" aria-label="专注预览" aria-pressed="false"><svg class="ico expand" aria-hidden="true"><use href="#i-expand"/></svg></button>
+        </div>
+      </div>
+      <div class="stage" id="stage">
+        <div class="surface">
+          <canvas width="1080" height="1080" id="echoPoster" hidden role="img" aria-label="ECHO 波形残影海报">请在支持 Canvas 的浏览器中预览海报。</canvas>
+          <canvas width="1080" height="1080" id="gravityPoster" hidden role="img" aria-label="字有引力，粒子引力海报"></canvas>
+          <canvas width="1080" height="1080" id="poster" role="img" aria-label="TYPE PLAY，液态金属海报"></canvas>
+          <p id="empty" hidden>输入文字以预览海报</p>
+        </div>
+      </div>
+      <div class="transport">
+        <button id="start" type="button" class="icon-btn" title="回到首帧 (Home)" aria-label="回到首帧" ><svg class="ico back" aria-hidden="true"><use href="#i-back"/></svg></button>
+        <button id="play" type="button" class="icon-btn" title="暂停" aria-label="暂停" ><svg class="ico pause" aria-hidden="true"><use href="#i-pause"/></svg></button>
+        <div class="time"><span id="at">0</span><span class="slash">/</span><span id="end">6</span> 秒</div>
+        <div class="timeline">
+          <div id="ruler" aria-hidden="true"></div>
+          <input id="seek" name="seek" type="range" min="0" max="10000" step="1" value="0" autocomplete="off" aria-label="播放进度" aria-keyshortcuts="Home End ArrowLeft ArrowRight">
+        </div>
+        <button id="loop" type="button" class="icon-btn" title="循环播放" aria-label="循环播放" aria-pressed="true"><svg class="ico repeat" aria-hidden="true"><use href="#i-repeat"/></svg></button>
+      </div>
+    </section>
+
+    <aside id="editor" tabindex="-1" aria-labelledby="edit-title">
+      <div class="editor-title"><h2 id="edit-title"><span id="currentTitle">液态金属</span></h2>
+        <button type="button" id="reset" title="恢复默认参数，保留海报名称">重置</button>
+      </div>
+
+
+      <details open id="typography">
+        <summary>文字<svg class="ico down" aria-hidden="true"><use href="#i-down"/></svg></summary>
+        <div class="controls">
+          <label class="copy"><input id="copy" name="copy" value="字有引力" autocomplete="off" spellcheck="false" aria-label="文字内容" aria-describedby="textError" placeholder="输入文字，如 FLOW…"><span id="count">4 / 24</span></label>
+          <div id="textError" role="status" aria-live="polite"></div>
+          <label class="typeface">
+            <span aria-hidden="true">字体</span>
+            <select id="font" name="font" aria-label="字体" autocomplete="off" translate="no">
+              <option value="metal">TYPE PLAY · 液态字形</option>
+              <option value="custom">字有引力 · 几何粗体</option>
+              <option value="black">Arial Black</option>
+              <option value="impact">Impact</option>
+              <option value="georgia">Georgia Bold</option>
+              <option value="mono">Consolas Bold</option>
+              <option value="sans">思源黑体 · Noto Sans SC</option>
+              <option value="serif">思源宋体 · Noto Serif SC</option>
+              <option value="yahei">微软雅黑</option>
+            </select><svg class="ico down" aria-hidden="true"><use href="#i-down"/></svg>
+          </label>
+          <div class="sliders">
+          <div class="adjust">
+            <label for="size">字号</label>
+            <input id="size" name="size" type="range" min="80" max="320" step="1" autocomplete="off">
+            <label class="number"><input type="number" id="sizeValue" name="sizeValue" min="80" max="320" step="1" inputmode="numeric" aria-label="字号数值" autocomplete="off"><span>px</span></label>
+          </div>
+          <div class="adjust">
+            <label for="tracking">字距</label>
+            <input id="tracking" name="tracking" type="range" min="-40" max="60" step="1" autocomplete="off">
+            <label class="number"><input type="number" id="trackingValue" name="trackingValue" min="-40" max="60" step="1" inputmode="numeric" aria-label="字距数值" autocomplete="off"><span>px</span></label>
+          </div>
+          </div>
+        </div>
+      </details>
+      <details open id="palette">
+        <summary>颜色<svg class="ico down" aria-hidden="true"><use href="#i-down"/></svg></summary>
+        <div class="colors">
+          <div class="pigment"><label class="ink"><input type="color" id="main" name="main" value="#b5ff26" autocomplete="off"><span id="inkLabel">粒子</span></label><input class="hex" translate="no" id="mainHex" name="mainHex" maxlength="7" autocomplete="off" spellcheck="false" aria-label="主色十六进制色值"></div>
+          <div class="pigment"><label class="ink"><input type="color" id="silver" name="silver" value="#dce1e7" autocomplete="off"><span id="silverLabel">残影</span></label><input class="hex" id="silverHex" name="silverHex" maxlength="7" autocomplete="off" spellcheck="false" translate="no" aria-label="辅助色十六进制色值"></div>
+          <div class="pigment"><label class="ink"><input type="color" id="paper" name="paper" value="#080808" autocomplete="off">背景</label><input class="hex" id="paperHex" name="paperHex" maxlength="7" autocomplete="off" spellcheck="false" translate="no" aria-label="背景色十六进制色值"></div>
+        </div>
+      </details>
+      <details open id="motion">
+        <summary>动效<svg class="ico down" aria-hidden="true"><use href="#i-down"/></svg></summary>
+        <div class="sliders">
+          <div class="adjust">
+            <label for="speed">速度</label>
+            <input id="speed" name="speed" type="range" min="0.25" max="3" step="0.05" autocomplete="off">
+            <label class="number"><input type="number" id="speedValue" name="speedValue" min="0.25" max="3" step="0.05" inputmode="decimal" aria-label="速度数值" autocomplete="off"><span>×</span></label>
+          </div>
+          <div class="adjust liquid-only">
+            <label for="roundness">圆润程度</label>
+            <input id="roundness" name="roundness" type="range" min="0" max="100" step="1" autocomplete="off">
+            <label class="number"><input type="number" id="roundnessValue" name="roundnessValue" min="0" max="100" step="1" inputmode="numeric" aria-label="圆润程度数值" autocomplete="off"><span>%</span></label>
+          </div>
+          <div class="adjust liquid-only">
+            <label for="flow">流体形变</label>
+            <input id="flow" name="flow" type="range" min="0" max="100" step="1" autocomplete="off">
+            <label class="number"><input type="number" id="flowValue" name="flowValue" min="0" max="100" step="1" inputmode="numeric" aria-label="流体形变数值" autocomplete="off"><span>%</span></label>
+          </div>
+          <div class="adjust liquid-only">
+            <label for="reflection">金属反射</label>
+            <input id="reflection" name="reflection" type="range" min="0" max="100" step="1" autocomplete="off">
+            <label class="number"><input type="number" id="reflectionValue" name="reflectionValue" min="0" max="100" step="1" inputmode="numeric" aria-label="金属反射数值" autocomplete="off"><span>%</span></label>
+          </div>
+          <div class="adjust liquid-only">
+            <label for="rim">边缘光</label>
+            <input id="rim" name="rim" type="range" min="0" max="100" step="1" autocomplete="off">
+            <label class="number"><input type="number" id="rimValue" name="rimValue" min="0" max="100" step="1" inputmode="numeric" aria-label="边缘光数值" autocomplete="off"><span>%</span></label>
+          </div>
+          <div class="adjust liquid-only" title="银滴数量，设为零关闭">
+            <label for="beads">银滴数量</label>
+            <input id="beads" name="beads" aria-label="银滴数量，设为零关闭" type="range" min="0" max="9" step="1" autocomplete="off">
+            <label class="number"><input type="number" id="beadsValue" name="beadsValue" min="0" max="9" step="1" inputmode="numeric" aria-label="银滴数量，设为零关闭数值" autocomplete="off"><span>枚</span></label>
+          </div>
+          <div class="adjust liquid-only" title="银滴活动范围">
+            <label for="drift">活动范围</label>
+            <input id="drift" name="drift" aria-label="银滴活动范围" type="range" min="0" max="100" step="1" autocomplete="off">
+            <label class="number"><input type="number" id="driftValue" name="driftValue" min="0" max="100" step="1" inputmode="numeric" aria-label="银滴活动范围数值" autocomplete="off"><span>%</span></label>
+          </div>
+          <div class="adjust gravity-only">
+            <label for="radius">粒子尺寸</label>
+            <input id="radius" name="radius" type="range" min="0.6" max="4" step="0.1" autocomplete="off">
+            <label class="number"><input type="number" id="radiusValue" name="radiusValue" min="0.6" max="4" step="0.1" inputmode="decimal" aria-label="粒子尺寸数值" autocomplete="off"><span>px</span></label>
+          </div>
+          <div class="adjust gravity-only">
+            <label for="density">粒子密度</label>
+            <input id="density" name="density" type="range" min="5" max="100" step="1" autocomplete="off">
+            <label class="number"><input type="number" id="densityValue" name="densityValue" min="5" max="100" step="1" inputmode="numeric" aria-label="粒子密度数值" autocomplete="off"><span>%</span></label>
+          </div>
+          <div class="adjust gravity-only" title="0° 向右，90° 向上，180° 向左，270° 向下">
+            <label for="direction">消散方向</label>
+            <input id="direction" name="direction" type="range" min="0" max="359" step="1" autocomplete="off">
+            <label class="number"><input type="number" id="directionValue" name="directionValue" min="0" max="359" step="1" inputmode="numeric" aria-label="消散方向数值" autocomplete="off"><span>°</span></label>
+          </div>
+          <div class="adjust gravity-only">
+            <label for="reach">消散范围</label>
+            <input id="reach" name="reach" type="range" min="0" max="460" step="1" autocomplete="off">
+            <label class="number"><input type="number" id="reachValue" name="reachValue" min="0" max="460" step="1" inputmode="numeric" aria-label="消散范围数值" autocomplete="off"><span>px</span></label>
+          </div>
+          <div class="adjust gravity-only">
+            <label for="gather">聚合程度</label>
+            <input id="gather" name="gather" type="range" min="0" max="100" step="1" autocomplete="off">
+            <label class="number"><input type="number" id="gatherValue" name="gatherValue" min="0" max="100" step="1" inputmode="numeric" aria-label="聚合程度数值" autocomplete="off"><span>%</span></label>
+          </div>
+          <div class="adjust echo-only">
+            <label for="wave">波幅</label>
+            <input id="wave" name="wave" type="range" min="0" max="80" step="1" autocomplete="off">
+            <label class="number"><input type="number" id="waveValue" name="waveValue" min="0" max="80" step="1" inputmode="numeric" aria-label="波幅数值" autocomplete="off"><span>px</span></label>
+          </div>
+          <div class="adjust echo-only">
+            <label for="pairs">残影数量</label>
+            <input id="pairs" name="pairs" type="range" min="0" max="10" step="1" autocomplete="off">
+            <label class="number"><input type="number" id="pairsValue" name="pairsValue" min="0" max="10" step="1" inputmode="numeric" aria-label="残影数量数值" autocomplete="off"><span>对</span></label>
+          </div>
+          <div class="adjust echo-only">
+            <label for="gap">残影间距</label>
+            <input id="gap" name="gap" type="range" min="1" max="20" step="1" autocomplete="off">
+            <label class="number"><input type="number" id="gapValue" name="gapValue" min="1" max="20" step="1" inputmode="numeric" aria-label="残影间距数值" autocomplete="off"><span>px</span></label>
+          </div>
+        </div>
+      </details>
+      <details id="advanced">
+        <summary>高级参数<svg class="ico down" aria-hidden="true"><use href="#i-down"/></svg></summary>
+        <div class="sliders liquid-only">
+          <div class="sliders" id="liquidFields"></div>
+          <label class="ink"><input type="color" id="highlight" name="highlight" autocomplete="off">高光颜色</label>
+        </div>
+        <div class="sliders gravity-only" id="gravityFields"></div>
+        <div class="sliders echo-only">
+          <label class="row5">波动方向<select id="waveSign" name="waveSign" autocomplete="off" class="pick"><option value="1">向右</option><option value="-1">向左</option></select></label>
+          <div class="sliders" id="echoFields"></div>
+        </div>
+      </details>
+      <details id="composition">
+        <summary>构图与背景<svg class="ico down" aria-hidden="true"><use href="#i-down"/></svg></summary>
+        <div class="sliders">
+          <label class="row5">水平对齐<select id="align" name="align" autocomplete="off" class="pick"><option value="left">左对齐</option><option value="center">居中</option><option value="right">右对齐</option></select></label>
+          <div class="sliders" id="layoutFields"></div>
+          <label class="row5">背景类型<select id="background" name="background" autocomplete="off" class="pick"><option value="solid">纯色</option><option value="gradient">线性渐变</option><option value="clear">透明</option></select></label>
+          <div id="backdropFields" class="sliders" hidden>
+            <label class="ink"><input id="endColor" name="endColor" autocomplete="off" type="color">渐变终点</label>
+          </div>
+          <p class="hint" id="bgHint"></p>
+        </div>
+      </details>
+    </aside>
+  </main>
+
+  <div id="notice" role="status" aria-live="polite"></div>
+  <dialog id="output" aria-labelledby="outputTitle">
+    <div class="dialog-title"><h2 id="outputTitle">导出作品</h2><button id="closeOutput" class="icon-btn" aria-label="关闭导出"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+    <fieldset id="options">
+      <label class="row5">文件格式<select id="format" name="format" autocomplete="off" class="pick"><option value="png">PNG · 当前帧</option><option value="webm" hidden>WebM · VP8</option><option value="mp4" hidden>MP4 · H.264</option></select></label>
+      <label class="row5">导出尺寸<select id="resolution" name="resolution" autocomplete="off" class="pick"></select></label>
+      <div id="movieOptions" hidden>
+        <label class="row5">帧率<select id="fps" name="fps" autocomplete="off" class="pick"><option>24</option><option selected>30</option><option>60</option></select></label>
+        <label class="row5">循环时长<select id="duration" name="duration" autocomplete="off" class="pick"></select></label>
+      </div>
+    </fieldset>
+    <p id="description" class="hint"></p>
+    <progress id="progress" aria-label="导出进度" max="100" value="0" hidden></progress>
+    <p id="exportState" role="status"></p>
+    <div class="dialogActions"><button id="cancelExport" class="lineBtn">取消</button><button class="cta" id="saveFile">导出 PNG</button></div>
+  </dialog>
+  <dialog id="shortcuts" aria-labelledby="keyTitle">
+    <div class="dialog-title"><h2 id="keyTitle">快捷键</h2><button id="dismiss" type="button" class="icon-btn" title="关闭快捷键说明" aria-label="关闭快捷键说明" ><svg class="ico close" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+    <dl>
+      <dt>播放或暂停</dt><dd>空格</dd>
+      <dt>回到首帧</dt><dd>Home</dd>
+      <dt>时间轴微调</dt><dd>← / → 约 0.033 秒</dd>
+      <dt>时间轴快移</dt><dd>Shift + ← / → 0.5 秒</dd>
+      <dt>专注预览</dt><dd>F</dd>
+      <dt>退出专注预览</dt><dd>Esc</dd>
+      <dt>撤销</dt><dd>Ctrl / ⌘ + Z</dd>
+      <dt>重做</dt><dd>Ctrl / ⌘ + Shift + Z</dd>
+      <dt>导出作品</dt><dd>Ctrl / ⌘ + S</dd>
+    </dl>
+  </dialog>
+<dialog id="conflict" aria-labelledby="conflictHeading">
+    <h2 id="conflictHeading">这个模板已有草稿</h2><p id="originalText"></p>
+    <p>用试写新建时，旧稿将备份到「我的预设」。</p>
+    <div><button id="keep">继续原稿</button><button id="useTrial">用试写新建</button></div>
+  </dialog>
+</body>
+</html>
